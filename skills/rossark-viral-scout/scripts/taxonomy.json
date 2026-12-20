@@ -1,0 +1,78 @@
+{
+ "formats": {
+  "talking-head": {
+   "label": "UGC talking head",
+   "desc": "A person talks to camera (selfie or desk). The app is named or shown while they talk."
+  },
+  "selfie-text-hook": {
+   "label": "UGC selfie with text hook",
+   "desc": "A silent or music-only selfie or lifestyle clip. A one-line or paragraph text hook on screen does the work; the app is named in the text or caption."
+  },
+  "skit-pov": {
+   "label": "UGC skit / POV meme",
+   "desc": "A short acted skit, POV or reaction meme. The joke or situation leads; the app is the punchline or the reason."
+  },
+  "app-talks-back": {
+   "label": "UGC app talks back",
+   "desc": "The creator talks with the app (AI tutor or AI voice) on a phone or tablet, with subtitles. The app is a character in the video."
+  },
+  "reaction-demo": {
+   "label": "UGC reaction + screen demo",
+   "desc": "The creator reacts while the app screen is shown (held up, split screen or cut-in)."
+  },
+  "screen-recording": {
+   "label": "Screen recording",
+   "desc": "Faceless recording of the app or game screen, often with a text hook or a quiz."
+  },
+  "text-story": {
+   "label": "Text story (chat screen)",
+   "desc": "A fake or real chat (iMessage, DM) plays out on screen, often over b-roll or gameplay."
+  },
+  "photo-carousel": {
+   "label": "Photo carousel",
+   "desc": "A swipeable photo post: meme, ranking, before/after or listicle slides."
+  },
+  "aesthetic-broll-text": {
+   "label": "Faceless b-roll with text",
+   "desc": "Stock-style or aesthetic footage with a tip, quote or hook in text. No face, no talking."
+  },
+  "animated": {
+   "label": "Animated / illustrated",
+   "desc": "2D or 3D animation, mascots, illustrated characters or pixel art."
+  },
+  "ai-generated": {
+   "label": "AI-generated video",
+   "desc": "Video made with AI video tools (characters, form demos)."
+  },
+  "widget-demo": {
+   "label": "Widget / lock-screen demo",
+   "desc": "The app shown working on a phone lock screen or home screen widget, often two phones."
+  },
+  "explainer": {
+   "label": "Faceless explainer",
+   "desc": "Editorial or 3D explainer: face analysis overlays, anatomy, clean headlines."
+  }
+ },
+ "niches": {
+  "language-learning": "Language learning",
+  "study": "Study / school",
+  "beauty-skincare": "Beauty / skincare / glow-up",
+  "fitness": "Fitness",
+  "food-nutrition": "Food / nutrition",
+  "womens-health": "Women's health",
+  "mental-health": "Mental health / journaling",
+  "dating-relationships": "Dating / relationships / rizz",
+  "faith": "Faith",
+  "quit-habits": "Quit habits / screen time",
+  "sleep-alarms": "Sleep / alarms",
+  "music": "Music",
+  "games": "Games / puzzles",
+  "pets": "Pets",
+  "ai-creative": "AI photo / video tools",
+  "ai-companion": "AI companion / chat",
+  "productivity": "Productivity / self-improvement",
+  "money": "Money",
+  "motivation": "Motivation / quotes",
+  "astrology": "Astrology / tarot"
+ }
+}
