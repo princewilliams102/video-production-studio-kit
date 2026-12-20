@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Director Deck 2.0 — Cloud Video & Image Studio</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="dot"></span>
+      <strong>Director Deck 2.0</strong>
+      <span class="badge" id="pod-badge">Checking Pod…</span>
+    </div>
+    <nav class="tabs" id="nav-tabs">
+      <button data-tab="create" class="active">Create</button>
+      <button data-tab="studio">Studio</button>
+      <button data-tab="assets">Assets</button>
+      <button data-tab="render">Render</button>
+      <button data-tab="vault">Vault</button>
+      <button data-tab="logs">Logs</button>
+    </nav>
+    <div class="actions">
+      <button id="btn-wake" class="btn-secondary">Wake GPU</button>
+      <button id="btn-stop" class="btn-danger">Stop GPU ($0/hr)</button>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <section id="view-root" class="view-root"></section>
+    <aside class="preview-dock">
+      <h3>9:16 Preview & Cost</h3>
+      <div class="phone-frame" id="preview-frame">
+        <p class="muted">Live aspect-ratio & cost preview</p>
+      </div>
+      <div class="cost-box" id="cost-box">Estimate: ~₦312 – ₦391 / 60s ad</div>
+    </aside>
+  </main>
+
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>

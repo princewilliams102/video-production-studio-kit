@@ -1,0 +1,199 @@
+{
+  "jobs": [
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-09 — VO Inside-Out Science & Fullness Montage",
+      "track": "ugc_video_ad",
+      "presenter_id": "ngozi",
+      "look_id": "vo_montage_09",
+      "wardrobe_category": "beauty_wellness",
+      "accent": "ng_queens_abuja_f",
+      "caption_style": "editorial",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "vo09_hook_bralette",
+          "beat_type": "broll_montage",
+          "duration_s": 7.0,
+          "spoken_text": "Tired of buying fitted dresses only to watch the chest hang flat, or sweating inside thick double-padded bras every day?",
+          "visual_context": "Clean full-bleed motion B-roll highlighting fuller natural silhouette in casual pink top.",
+          "camera_move": "static_mcu",
+          "broll_asset": "broll_motion_pink_bralette.mp4",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_02_root_cause",
+          "slug": "vo09_root_cause",
+          "beat_type": "broll_montage",
+          "duration_s": 8.0,
+          "spoken_text": "Here is why surface body oils and generic lotions fail you: real fullness and firmness need support from inside and out.",
+          "visual_context": "Clean side-profile before and after bust lift comparison in fitted neutral tank.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "proof_side_profile_ba.png",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_product_reveal",
+          "slug": "vo09_product_reveal",
+          "beat_type": "broll_montage",
+          "duration_s": 7.5,
+          "spoken_text": "Meet Andrew Wellness Breast Enlargement Herbal Tea and Cream—a 100% natural 2-in-1 botanical system for fuller curves.",
+          "visual_context": "Clean white studio spotlight of Andrew Wellness Herbal Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "02_clean_white_bg_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Herbal Tea + Cream Set"
+        },
+        {
+          "scene_id": "sc_04_tea_ritual",
+          "slug": "vo09_tea_ritual",
+          "beat_type": "broll_montage",
+          "duration_s": 7.5,
+          "spoken_text": "Steep one warm tea bag every morning to nourish internal tissue and support natural feminine fullness from within.",
+          "visual_context": "Warm steaming herbal tea mug beside the Andrew Wellness pouch and cream jar.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "lifestyle_tea_mug_cream.png",
+          "use_static_broll": true,
+          "benefit_pill": "Nourishes From Within"
+        },
+        {
+          "scene_id": "sc_05_cream_massage",
+          "slug": "vo09_cream_massage",
+          "beat_type": "broll_montage",
+          "duration_s": 7.5,
+          "spoken_text": "Then massage the rich herbal firming cream gently upward daily to lift, tone, and shape your chest externally.",
+          "visual_context": "Clean external cream application skincare routine close-up.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "cream_application_clean.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "Firms, Lifts & Tones"
+        },
+        {
+          "scene_id": "sc_06_curves_proof",
+          "slug": "vo09_curves_proof",
+          "beat_type": "broll_montage",
+          "duration_s": 7.0,
+          "spoken_text": "Consistent 14 to 30 day use supports a perkier, rounder bustline in fitted outfits with zero harsh chemicals.",
+          "visual_context": "Real-motion full bust silhouette in deep halter neckline.",
+          "camera_move": "static_mcu",
+          "broll_asset": "broll_motion_leopard_bust.mp4",
+          "use_static_broll": true,
+          "benefit_pill": "14–30 Day Results"
+        },
+        {
+          "scene_id": "sc_07_cta_cod",
+          "slug": "vo09_cta_cod",
+          "beat_type": "broll_montage",
+          "duration_s": 7.0,
+          "spoken_text": "Tap the link below to order your pack today—delivery is free nationwide and you pay cash at your doorstep.",
+          "visual_context": "Botanical studio bundle of Andrew Wellness Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "03_studio_crystal_herbs_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Free Delivery • Pay on Delivery"
+        }
+      ]
+    },
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-10 — VO Pidgin Social Proof & COD Delivery Montage",
+      "track": "ugc_video_ad",
+      "presenter_id": "kemi",
+      "look_id": "vo_montage_10",
+      "wardrobe_category": "beauty_wellness",
+      "accent": "ng_pidgin_street_f",
+      "caption_style": "bold",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "vo10_hook_party_curves",
+          "beat_type": "broll_montage",
+          "duration_s": 7.5,
+          "spoken_text": "Make we talk truth: e dey pain when your friends dey rock fitted gowns and your chest hang flat inside every top.",
+          "visual_context": "Real-motion curvy Nigerian lifestyle clip in sleek fitted kitchen look.",
+          "camera_move": "static_mcu",
+          "broll_asset": "broll_motion_curvy_kitchen.mp4",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_02_pain_split",
+          "slug": "vo10_pain_split",
+          "beat_type": "broll_montage",
+          "duration_s": 7.5,
+          "spoken_text": "Maybe you don waste money for random Instagram oils, or your mind dey think surgery—abeg no risk your health.",
+          "visual_context": "Tie-dye fitted top before-and-after bust transformation comparison.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "proof_tiedye_ba.png",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_anti_agbo",
+          "slug": "vo10_anti_agbo",
+          "beat_type": "broll_montage",
+          "duration_s": 7.5,
+          "spoken_text": "Forget local agbo wey go swell for just two days—real lasting fullness needs a clean, gentle 2-in-1 herbal routine.",
+          "visual_context": "Neutral fitted tank top before-and-after fullness comparison.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "proof_tank_ba.png",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_04_product_combo",
+          "slug": "vo10_product_combo",
+          "beat_type": "broll_montage",
+          "duration_s": 8.0,
+          "spoken_text": "Andrew Wellness Herbal Tea and Cream na natural combo: drink warm tea every morning and rub the firming cream at night.",
+          "visual_context": "Botanical studio bundle of Andrew Wellness Herbal Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "03_studio_crystal_herbs_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Natural 2-in-1 Combo"
+        },
+        {
+          "scene_id": "sc_05_whatsapp_proof",
+          "slug": "vo10_whatsapp_proof",
+          "beat_type": "broll_montage",
+          "duration_s": 7.0,
+          "spoken_text": "Within 14 to 30 days, Nigerian women already see fuller, firmer breasts and rock fitted dresses comfortably.",
+          "visual_context": "Verified WhatsApp buyer feedback showing real lifted chest results.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "whatsapp_testimonial_ba_2.png",
+          "use_static_broll": true,
+          "benefit_pill": "Verified Buyer Results"
+        },
+        {
+          "scene_id": "sc_06_confidence_clip",
+          "slug": "vo10_confidence_clip",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Your fitted tops sit cleanly, zero padded bra stress, and zero side effects inside this hot weather.",
+          "visual_context": "Real-motion confident fuller bust silhouette in striped summer top.",
+          "camera_move": "static_mcu",
+          "broll_asset": "broll_motion_striped_bust.mp4",
+          "use_static_broll": true,
+          "benefit_pill": "Zero Padded Bra Stress"
+        },
+        {
+          "scene_id": "sc_07_cta_cod",
+          "slug": "vo10_cta_cod",
+          "beat_type": "broll_montage",
+          "duration_s": 7.0,
+          "spoken_text": "Tap the link below order your own now! Free delivery anywhere for Nigeria, and na pay on delivery.",
+          "visual_context": "Crisp white studio bundle of Andrew Wellness Herbal Tea and Cream.",
+          "camera_move": "slow_pan",
+          "broll_asset": "02_clean_white_bg_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Free Nationwide COD"
+        }
+      ]
+    }
+  ]
+}

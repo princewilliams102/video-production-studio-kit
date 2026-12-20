@@ -1,0 +1,97 @@
+{
+  "jobs": [
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-01 — Adaeze: Postpartum Lift & Fullness",
+      "track": "ugc_video_ad",
+      "presenter_id": "adaeze",
+      "look_id": "adaeze_home_porch_v2",
+      "wardrobe_category": "beauty_wellness",
+      "accent": "ng_queens_abuja_f",
+      "caption_style": "editorial",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_postpartum_porch",
+          "beat_type": "talking_head",
+          "anchor_asset": "adaeze_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Motherhood changes so many things about your body—and even after nursing, you notice your bustline loses fullness.",
+          "visual_context": "Adaeze on her bright shaded Nigerian porch wearing a fitted deep plunging scoop-sweetheart cream ribbed wrap top with very visible full curvy bustline and gold stud earrings, speaking warmly to camera.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "before_after_clothes_fit",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Your old fitted tops hang loose, and relying on hot double-padded bras just to fill a dress gets exhausting fast.",
+          "visual_context": "Before-and-after bust fullness transformation comparison in fitted patterned tank top, full-bleed clean framing.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "proof_tiedye_ba.png",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_confident_fit",
+          "beat_type": "talking_head",
+          "anchor_asset": "adaeze_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Honestly, after babies or weight loss, every woman deserves to feel full, lifted, and confident in fitted clothes again.",
+          "visual_context": "Adaeze on the same bright shaded Nigerian porch in the deep plunging cream ribbed wrap top showing her full curvy bustline, subtle hand gesture and empathetic smile.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_bundle_spotlight",
+          "beat_type": "broll_montage",
+          "duration_s": 7.0,
+          "spoken_text": "That's why I started Andrew Wellness Breast Enlargement Herbal Tea and Cream—a natural 2-in-1 set supporting fullness inside and out.",
+          "visual_context": "Studio spotlight of the Andrew Wellness Breast Enlargement Herbal Tea pouch and Cream jar with fresh hibiscus flowers and botanical herbs.",
+          "camera_move": "slow_pan",
+          "broll_asset": "03_studio_crystal_herbs_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Herbal Tea + Cream Set"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_reveal_hold",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "adaeze_anchor_b.jpg",
+          "duration_s": 6.5,
+          "spoken_text": "The herbal tea nourishes you from within, while this lifting cream firms, shapes, and tones your chest naturally.",
+          "visual_context": "Adaeze on the bright porch wearing the same deep plunging cream ribbed wrap top with her full bustline unblocked in the center, holding the Andrew Wellness Herbal Tea pouch and Cream jar cleanly.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "100% Natural Formula"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "tea_and_cream_ritual",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Just take one warm cup each morning and massage the cream upward daily for noticeably firmer, rounder results.",
+          "visual_context": "Clean skincare routine closeup showing cream gently massaged into the upper chest in warm natural light.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "cream_application_clean.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "Visible Lift in Weeks"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_order_cod",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "adaeze_anchor_b.jpg",
+          "duration_s": 6.5,
+          "spoken_text": "Tap the link below to order your pack today with free nationwide delivery and pay right at your doorstep.",
+          "visual_context": "Adaeze smiling confidently on the shaded porch wearing the plunging cream ribbed wrap top with her full bustline visible between the Andrew Wellness Herbal Tea pouch and Cream jar.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Free Delivery • Pay on Delivery"
+        }
+      ]
+    }
+  ]
+}

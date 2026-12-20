@@ -1,0 +1,132 @@
+{
+  "avatars": [
+    {
+      "id": "adaeze",
+      "name": "Adaeze",
+      "gender": "female",
+      "age": 32,
+      "age_band": "25-34",
+      "vibe": "beauty_wellness",
+      "voice": "Sulafat",
+      "accent": "ng_lagos_everyday_f",
+      "persona_notes": "Warm, empathetic 32-year-old Lagos mother and wellness storyteller with calm, trustworthy delivery.",
+      "avatar_filename": "adaeze_ref.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "tolu",
+      "name": "Tolu",
+      "gender": "female",
+      "age": 28,
+      "age_band": "25-34",
+      "vibe": "polished_founder",
+      "voice": "Achernar",
+      "accent": "ng_british_lagos_f",
+      "persona_notes": "Poised, articulate 28-year-old Victoria Island Lagos creator with Nigerian-British schooling and crisp natural diction.",
+      "avatar_filename": "tolu_ref.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "amara",
+      "name": "Amara",
+      "gender": "female",
+      "age": 27,
+      "age_band": "25-34",
+      "vibe": "energetic_ugc",
+      "voice": "Callirrhoe",
+      "accent": "ng_american_lagos_f",
+      "persona_notes": "Confident 27-year-old Lagos lifestyle creator with warm Nigerian-American cadence and relatable honesty.",
+      "avatar_filename": "02_amara_studio.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "zainab",
+      "name": "Zainab",
+      "gender": "female",
+      "age": 23,
+      "age_band": "18-24",
+      "vibe": "beauty_wellness",
+      "voice": "Leda",
+      "accent": "ng_lagos_soft_f",
+      "persona_notes": "Calm, relatable 23-year-old Lagos skincare and wellness creator with gentle natural tone.",
+      "avatar_filename": "kemi_ref.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "kemi",
+      "name": "Kemi",
+      "gender": "female",
+      "age": 29,
+      "age_band": "25-34",
+      "vibe": "street_smart",
+      "voice": "Zephyr",
+      "accent": "ng_pidgin_street_f",
+      "persona_notes": "Candid, high-energy 29-year-old Lagos creator fluent in local Lagos Nigerian English and natural Pidgin cadence.",
+      "avatar_filename": "kemi_ref.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "chidi",
+      "name": "Chidi",
+      "gender": "male",
+      "age_band": "25-34",
+      "vibe": "polished_founder",
+      "voice": "Charon",
+      "accent": "ng_male_founder",
+      "persona_notes": "Confident Nigerian founder & tech/business reviewer with steady pacing.",
+      "avatar_filename": "18_chidi_founder.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "tunde",
+      "name": "Tunde",
+      "gender": "male",
+      "age_band": "35-44",
+      "vibe": "executive",
+      "voice": "Fenrir",
+      "accent": "global_uk_us_polished",
+      "persona_notes": "Clear, authoritative B2B and high-ticket product specialist.",
+      "avatar_filename": "21_tunde_exec.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "ngozi",
+      "name": "Ngozi",
+      "gender": "female",
+      "age": 33,
+      "age_band": "25-34",
+      "vibe": "corporate_polished",
+      "voice": "Erinome",
+      "accent": "ng_british_corporate_f",
+      "persona_notes": "Poised 33-year-old Lagos corporate professional with refined Nigerian-British diction and warm confidence.",
+      "avatar_filename": "ngozi_ref.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "amaka",
+      "name": "Amaka",
+      "gender": "female",
+      "age": 26,
+      "age_band": "25-34",
+      "vibe": "energetic_ugc",
+      "voice": "Kore",
+      "accent": "ng_american_lagos_f",
+      "persona_notes": "Upbeat, relatable 26-year-old Lagos fitness & lifestyle creator with modern Nigerian-American cadence.",
+      "avatar_filename": "amaka_ref.jpg",
+      "synthetic": false
+    },
+    {
+      "id": "bisi",
+      "name": "Bisi",
+      "gender": "female",
+      "age": 39,
+      "age_band": "35-44",
+      "vibe": "beauty_wellness",
+      "voice": "Gacrux",
+      "accent": "ng_lagos_mature_f",
+      "persona_notes": "Grounded 39-year-old Lagos wellness advisor with reassuring mature warmth and steady delivery.",
+      "avatar_filename": "bisi_ref.jpg",
+      "synthetic": false
+    }
+  ]
+}

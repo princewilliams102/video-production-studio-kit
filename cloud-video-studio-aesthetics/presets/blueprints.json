@@ -1,0 +1,17 @@
+{
+  "60s_ugc_ad": {
+    "label": "60s Multi-Cut UGC Ad (5x10s H3 + 10s B-Roll)",
+    "total_seconds": 60,
+    "beats": ["hook", "problem", "demo", "proof", "offer", "cta"]
+  },
+  "30s_direct_pdp": {
+    "label": "30s Direct Offer Ad",
+    "total_seconds": 30,
+    "beats": ["hook", "demo", "cta"]
+  },
+  "15s_hook_test": {
+    "label": "15s Hook Variant",
+    "total_seconds": 15,
+    "beats": ["hook", "cta"]
+  }
+}

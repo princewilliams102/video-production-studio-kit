@@ -1,0 +1,748 @@
+{
+  "jobs": [
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-01 \u2014 Adaeze: Postpartum Lift & Fullness",
+      "track": "ugc_video_ad",
+      "presenter_id": "adaeze",
+      "look_id": "adaeze_home_porch_v2",
+      "wardrobe_category": "beauty_wellness",
+      "accent": "ng_queens_abuja_f",
+      "caption_style": "editorial",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_postpartum_porch",
+          "beat_type": "talking_head",
+          "anchor_asset": "adaeze_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Motherhood changes so many things about your body\u2014and even after nursing, you notice your bustline loses fullness.",
+          "visual_context": "Adaeze on her bright shaded Nigerian porch wearing a fitted deep plunging scoop-sweetheart cream ribbed wrap top with very visible full curvy bustline and gold stud earrings, speaking warmly to camera.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "before_after_clothes_fit",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Your old fitted tops hang loose, and relying on hot double-padded bras just to fill a dress gets exhausting fast.",
+          "visual_context": "Before-and-after bust fullness transformation comparison in fitted patterned tank top.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "sag_03_left.jpg",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_confident_fit",
+          "beat_type": "talking_head",
+          "anchor_asset": "adaeze_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Honestly, after babies or weight loss, every woman deserves to feel full, lifted, and confident in fitted clothes again.",
+          "visual_context": "Adaeze on the bright shaded Nigerian porch in the deep plunging cream ribbed wrap top showing her full curvy bustline, subtle hand gesture and empathetic smile.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_bundle_spotlight",
+          "beat_type": "broll_montage",
+          "duration_s": 7.0,
+          "spoken_text": "That's why I started Andrew Wellness Breast Enlargement Herbal Tea and Cream\u2014a natural 2-in-1 set supporting fullness inside and out.",
+          "visual_context": "Studio spotlight of the Andrew Wellness Breast Enlargement Herbal Tea pouch and Cream jar with botanical herbs.",
+          "camera_move": "slow_pan",
+          "broll_asset": "03_studio_crystal_herbs_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Herbal Tea + Cream Set"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_reveal_hold",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "adaeze_anchor_b.jpg",
+          "duration_s": 6.5,
+          "spoken_text": "The herbal tea nourishes you from within, while this lifting cream firms, shapes, and tones your chest naturally.",
+          "visual_context": "Adaeze on the bright porch wearing the same deep plunging cream ribbed wrap top with her full bustline unblocked in the center, holding the Herbal Tea pouch and Cream jar cleanly.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "100% Natural Formula"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "tea_and_cream_ritual",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Just take one warm cup each morning and massage the cream upward daily for noticeably firmer, rounder results.",
+          "visual_context": "Skincare routine closeup showing cream gently massaged into the upper chest.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "tea_glass_clean.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "Visible Lift in Weeks"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_order_cod",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "adaeze_anchor_b.jpg",
+          "duration_s": 6.5,
+          "spoken_text": "Tap the link below to order your pack today with free nationwide delivery and pay right at your doorstep.",
+          "visual_context": "Adaeze smiling confidently on the shaded porch with her full bustline visible between the Herbal Tea pouch and Cream jar.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Free Delivery \u2022 Pay on Delivery"
+        }
+      ]
+    },
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-02 \u2014 Tolu: Owambe Gown Fit & Fullness",
+      "track": "ugc_video_ad",
+      "presenter_id": "tolu",
+      "look_id": "tolu_owambe_prep_v2",
+      "wardrobe_category": "premium_occasion",
+      "accent": "ng_lagos_polished_f",
+      "caption_style": "editorial",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_owambe_gown",
+          "beat_type": "talking_head",
+          "anchor_asset": "tolu_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Let's be honest\u2014there is nothing worse than buying a gorgeous Owambe dress and feeling the top half hang flat.",
+          "visual_context": "Tolu beside her sunlit Lagos bedroom vanity mirror in an emerald and gold off-shoulder sweetheart Ankara top showcasing a fuller curvy bustline, lively warm eye contact.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "side_profile_lift_broll",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "You try three different bras and heavy foam pads just to step out comfortably in this hot Lagos weather.",
+          "visual_context": "Side-profile before and after bust lift transformation in fitted neutral tank top.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "pain_01_mirror_green_dress.jpg",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_dress_fitting",
+          "beat_type": "talking_head",
+          "anchor_asset": "tolu_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Every woman wants her curves to fill fitted outfits effortlessly without suffocating inside thick padded bras all weekend.",
+          "visual_context": "Tolu in the emerald and gold off-shoulder Ankara top beside the vanity mirror, warm confident smile and slight head gesture.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_reveal_owambe_bundle",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "That's why women everywhere use Andrew Wellness Breast Enlargement Herbal Tea and Cream\u2014pairing natural tea with a rich firming cream.",
+          "visual_context": "Crisp white studio bundle showing Andrew Wellness Herbal Tea pouch and Cream jar clearly.",
+          "camera_move": "slow_pan",
+          "broll_asset": "02_clean_white_bg_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "2-Part Beauty Set"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_hold_tolu",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "tolu_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "The warm herbal tea supports fullness from inside, while the external cream lifts, firms, and shapes naturally.",
+          "visual_context": "Tolu in her emerald and gold Ankara top beside the vanity mirror presenting the Andrew Wellness set clearly beside her bustline.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Lifts + Shapes Naturally"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "ritual_sip_lifestyle",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Stay consistent every day with morning tea and evening massage, and watch how your dresses sit before your next event.",
+          "visual_context": "Woman with full curves holding steaming herbal tea mug beside Andrew Wellness pouch and cream jar.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "ritual_02_sipping_tea_dining.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "Event-Ready Curves"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_owambe_order",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "tolu_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Tap the link below right now to check the promo pack with free delivery and pay on delivery.",
+          "visual_context": "Tolu smiling warmly in the emerald Ankara top with her products cleanly in frame.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Pay On Delivery"
+        }
+      ]
+    },
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-03 \u2014 Zainab: Anti-Agbo Skeptic Routine",
+      "track": "ugc_video_ad",
+      "presenter_id": "zainab",
+      "look_id": "zainab_kitchen_counter_v2",
+      "wardrobe_category": "home_lounge",
+      "accent": "ng_pidgin_street_f",
+      "caption_style": "bold",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_anti_agbo",
+          "beat_type": "talking_head",
+          "anchor_asset": "zainab_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Abeg, let's talk true\u2014forget random market agbo and sketchy online creams that only swell for two days and fade.",
+          "visual_context": "Zainab at her bright modern kitchen counter in a fitted sage ribbed lounge top and champagne silk headscarf, direct candid expression.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "whatsapp_proof_real",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Most unlabelled mixtures have zero real formula and zero consistency, leaving people disappointed every single time.",
+          "visual_context": "Real buyer WhatsApp feedback screenshot showing natural fuller firmer bust results.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "12_TheCarGuy233_2128626099257028745_1.mp4",
+          "use_static_broll": false
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_skeptic_trust",
+          "beat_type": "talking_head",
+          "anchor_asset": "zainab_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "You deserve something properly packaged, completely natural, and gentle enough to actually stay consistent with every morning.",
+          "visual_context": "Zainab at the sunlit kitchen counter in her sage lounge top and silk headscarf, sincere trustworthy delivery.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_bundle_sealed",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "That's the difference with Andrew Wellness Breast Enlargement Herbal Tea and Cream\u2014cleanly sealed as a complete 2-in-1 set.",
+          "visual_context": "Botanical studio bundle of sealed Andrew Wellness Herbal Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "03_studio_crystal_herbs_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Sealed 2-Part Set"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_hold_zainab",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "zainab_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "No guesswork at all\u2014steep one warm tea bag daily and massage the herbal cream upward according to the jar.",
+          "visual_context": "Zainab at her kitchen counter presenting the sealed Andrew Wellness Herbal Tea pouch and Cream jar.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Clear Daily Steps"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "tank_confidence_broll",
+          "beat_type": "broll_montage",
+          "duration_s": 6.0,
+          "spoken_text": "Real natural fullness builds week by week so your tops fit the way you want without harsh chemicals.",
+          "visual_context": "Full curvy silhouette closeup in fitted black tank top.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "09_ddjiilt_2128278632850141466_4.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "100% Herbal Blend"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_cod_trust",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "zainab_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Best part: delivery is free nationwide and you pay on delivery when the rider arrives. Tap the link below.",
+          "visual_context": "Zainab smiling reassuringly at the kitchen counter holding the Andrew Wellness set.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Free Nationwide COD"
+        }
+      ]
+    },
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-04 \u2014 Ngozi: Corporate Confidence & Fitted Blouses",
+      "track": "ugc_video_ad",
+      "presenter_id": "ngozi",
+      "look_id": "ngozi_office_desk_v2",
+      "wardrobe_category": "corporate_professional",
+      "accent": "ng_queens_abuja_f",
+      "caption_style": "editorial",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_oversized_blazers",
+          "beat_type": "talking_head",
+          "anchor_asset": "ngozi_anchor_a.jpg",
+          "duration_s": 6.5,
+          "spoken_text": "If you keep hiding under oversized blazers because tailored office blouses gap awkwardly on your chest, listen closely.",
+          "visual_context": "Ngozi at her sunlit modern Lagos office desk wearing an open tailored burgundy blazer over a plunging ivory silk camisole, poised confident expression.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "workwear_fit_broll",
+          "beat_type": "broll_montage",
+          "duration_s": 6.0,
+          "spoken_text": "You spend good money on sleek corporate outfits yet still layer heavy jackets even in scorching afternoon heat.",
+          "visual_context": "Before-and-after bust fullness comparison in fitted beige tank top.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "pain_01_mirror_green_dress.jpg",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_executive_poise",
+          "beat_type": "talking_head",
+          "anchor_asset": "ngozi_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Surface moisturizers never build real support, which is why busy women switch to a structured inside-out wellness routine.",
+          "visual_context": "Ngozi at the bright Lagos office desk in her burgundy blazer and ivory camisole, articulate poised delivery.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_reveal_corporate_pack",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Andrew Wellness Breast Enlargement Herbal Tea and Cream pairs an internal botanical infusion with an external lifting cream.",
+          "visual_context": "Clean white studio packshot of the Andrew Wellness Herbal Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "02_clean_white_bg_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Inside-Out System"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_hold_ngozi",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "ngozi_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Two minutes in the morning and evening fits cleanly into any schedule\u2014no messy oils and no risky procedures.",
+          "visual_context": "Ngozi beside her office desk in the open burgundy blazer and ivory camisole holding the Tea pouch and Cream jar neatly.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Two-Step Self-Care"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "buyer_result_proof_2",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Women across Lagos and Abuja are already seeing perkier, firmer curves and stepping into fitted blouses with ease.",
+          "visual_context": "Verified WhatsApp customer feedback sharing lifted, firmer chest results.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "ritual_02_sipping_tea_dining.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "Verified Results"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_corporate_order",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "ngozi_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Tap the link below to arrange discreet free delivery straight to your home or office\u2014you pay on delivery.",
+          "visual_context": "Ngozi smiling calmly at her office desk holding the Andrew Wellness duo.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Discreet Free COD"
+        }
+      ]
+    },
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-05 \u2014 Amaka: Post-Weight-Loss Bustline Routine",
+      "track": "ugc_video_ad",
+      "presenter_id": "amaka",
+      "look_id": "amaka_home_gym_v2",
+      "wardrobe_category": "casual_everyday",
+      "accent": "ng_lagos_polished_f",
+      "caption_style": "editorial",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_weight_loss_bust",
+          "beat_type": "talking_head",
+          "anchor_asset": "amaka_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Nobody warns you about this after weight loss: your waist gets snatched, yet suddenly your chest feels completely deflated.",
+          "visual_context": "Amaka in her airy sunlit home workout corner wearing a fitted terracotta ribbed zip-top unzipped low showcasing lifted curves and full cleavage.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "post_diet_shape_broll",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Rapid fat loss drains upper fullness first, leaving sports bras feeling hollow and fitted tops lacking natural lift.",
+          "visual_context": "Side-profile before-and-after chest transformation comparison.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "sag_03_clean.jpg",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_curves_balance",
+          "beat_type": "talking_head",
+          "anchor_asset": "amaka_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "I hated trading one insecurity for another\u2014until I built a gentle daily herbal routine focused specifically on restoring fullness.",
+          "visual_context": "Amaka in the sunlit workout corner wearing the terracotta unzipped ribbed top, upbeat natural posture.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_reveal_fitness_pack",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Andrew Wellness Breast Enlargement Herbal Tea and Cream nourishes feminine fullness inside while firming and toning skin outside.",
+          "visual_context": "Botanical studio bundle of Andrew Wellness Herbal Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "03_studio_crystal_herbs_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Tea + Cream Combo"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_hold_amaka",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "amaka_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Just like your workouts, daily consistency wins\u2014morning warm herbal tea plus a quick upward massage every single night.",
+          "visual_context": "Amaka in the sunlit workout corner wearing the low-zipped terracotta athletic top presenting the Herbal Tea pouch and Cream jar beside her bust.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Restore Natural Lift"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "routine_cream_fitness",
+          "beat_type": "broll_montage",
+          "duration_s": 6.0,
+          "spoken_text": "Within weeks, your silhouette feels rounder, firmer, and balanced again without harsh pills or expensive procedures.",
+          "visual_context": "External cream massage application ritual in warm daylight.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "01_rubimyam_2115322075933990973_1.mp4",
+          "use_static_broll": false,
+          "benefit_pill": "No Harsh Pills"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_fitness_order",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "amaka_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Tap the link below to claim your set today with free delivery nationwide and pay right on delivery.",
+          "visual_context": "Amaka smiling encouragingly in her workout corner holding the Andrew Wellness set.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Order With COD"
+        }
+      ]
+    },
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-06 \u2014 Bisi: Inside-Out Herbal Science Explainer",
+      "track": "ugc_video_ad",
+      "presenter_id": "bisi",
+      "look_id": "bisi_apothecary_studio_v2",
+      "wardrobe_category": "nigerian_contemporary",
+      "accent": "ng_abuja_warm_f",
+      "caption_style": "editorial",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_lotion_myth",
+          "beat_type": "talking_head",
+          "anchor_asset": "bisi_anchor_a.jpg",
+          "duration_s": 6.5,
+          "spoken_text": "Stop rubbing generic body lotions on your chest expecting a real change\u2014surface moisturizers never nourish deep supporting tissue.",
+          "visual_context": "Bisi in her sunlit wellness consultation studio wearing a tailored mustard-and-indigo Ankara sweetheart top showing full bust curves, authoritative warm tone.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "tissue_support_proof",
+          "beat_type": "broll_montage",
+          "duration_s": 6.0,
+          "spoken_text": "Whether loss of firmness came from nursing, age, or dieting, single-step lotions leave your silhouette looking exactly the same.",
+          "visual_context": "Tie-dye top before-and-after bust fullness comparison.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "sag_03_left.jpg",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_dual_science",
+          "beat_type": "talking_head",
+          "anchor_asset": "bisi_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Lasting feminine fullness takes two coordinated steps working together from the inside out and outside in.",
+          "visual_context": "Bisi in her sunlit botanical wellness studio wearing the mustard-and-indigo Ankara sweetheart top, reassuring clear posture.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_reveal_advisor",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Andrew Wellness pairs plant-based Herbal Tea for internal nourishment with a rich topical Cream that firms and shapes externally.",
+          "visual_context": "Crisp white studio bundle of Andrew Wellness Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "02_clean_white_bg_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Inside + Outside Set"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_hold_bisi",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "bisi_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Enjoy one warm cup each morning and apply the firming cream nightly to support perkier, naturally fuller curves.",
+          "visual_context": "Bisi in the sunlit studio presenting both Andrew Wellness products beside her sweetheart Ankara neckline.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Zero Harsh Chemicals"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "lifestyle_tea_routine",
+          "beat_type": "broll_montage",
+          "duration_s": 6.0,
+          "spoken_text": "Thousands of Nigerian women follow this balanced routine for steady 14 to 30 day confidence without side effects.",
+          "visual_context": "Curvy woman enjoying steaming Andrew Wellness herbal tea next to pouch and cream jar.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "tea_glass_clean.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "14\u201330 Day Routine"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_advisor_order",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "bisi_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Tap the link below to order your complete set with free nationwide delivery and pay on delivery.",
+          "visual_context": "Bisi smiling warmly in her wellness studio holding the Andrew Wellness set.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Tap Link To Order"
+        }
+      ]
+    },
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-07 \u2014 Kemi: Bestie Call & Ditching Padded Bras",
+      "track": "ugc_video_ad",
+      "presenter_id": "kemi",
+      "look_id": "kemi_living_sofa_v2",
+      "wardrobe_category": "beauty_wellness",
+      "accent": "ng_pidgin_street_f",
+      "caption_style": "bold",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": false,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_lagos_heat_padding",
+          "beat_type": "talking_head",
+          "anchor_asset": "zainab_sofa_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Babes wait\u2014how long we go keep wearing heavy double-padded bra inside this hot Lagos sun? Come hear this.",
+          "visual_context": "Kemi leaning forward on her cozy cream living-room sofa wearing a deep plunging coral ribbed wrap top showing prominent cleavage and gold hoops, lively FaceTime bestie vibe.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "whatsapp_proof_bestie",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Sweaty foam pads slip around all day when all you want is natural curves that look good inside any light top.",
+          "visual_context": "WhatsApp client review sharing firmer lifted chest transformation.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "12_TheCarGuy233_2128626099257028745_1.mp4",
+          "use_static_broll": false
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_bestie_secret",
+          "beat_type": "talking_head",
+          "anchor_asset": "zainab_sofa_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Wait until you see how easy my new routine is\u2014no surgery tension, no fake foams, just steady natural care.",
+          "visual_context": "Kemi on the cozy cream sofa in the plunging coral wrap top smiling playfully to camera.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_reveal_bestie_pack",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Na Andrew Wellness Breast Enlargement Herbal Tea and Cream\u2014the tea builds fullness inside while the cream lifts outside.",
+          "visual_context": "Botanical studio bundle showing Andrew Wellness Herbal Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "03_studio_crystal_herbs_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "Tea + Cream Set"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_hold_kemi",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "zainab_sofa_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "One warm cup every morning plus gentle upward cream massage at night\u2014your tops go start fitting effortlessly.",
+          "visual_context": "Kemi on the sofa in the coral plunging top holding the Herbal Tea pouch and Cream jar cleanly.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Effortless Daily Routine"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "tank_top_confidence",
+          "beat_type": "broll_montage",
+          "duration_s": 6.0,
+          "spoken_text": "No need to hide behind baggy clothes or dodge beach invites anymore\u2014step out looking full and confident.",
+          "visual_context": "Full curvy silhouette closeup in fitted black tank top.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "ba_01_tank_top.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "Zero Padding Needed"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_bestie_link",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "zainab_sofa_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Delivery is completely free nationwide and you pay only when the rider reaches you. Tap the link below now!",
+          "visual_context": "Kemi grinning warmly on the cream sofa holding the Andrew Wellness set.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Pay When Rider Arrives"
+        }
+      ]
+    },
+    {
+      "project_id": "andrew_wellness_pilot_v1",
+      "title": "AW-PILOT-08 \u2014 Adaeze: Morning Tea & Night Cream Ritual",
+      "track": "ugc_video_ad",
+      "presenter_id": "adaeze",
+      "look_id": "adaeze_porch_ritual_v3",
+      "wardrobe_category": "beauty_wellness",
+      "accent": "ng_queens_abuja_f",
+      "caption_style": "editorial",
+      "enable_top_banner": false,
+      "lip_sync_mode": "h3_direct",
+      "aspect_ratio": "9:16",
+      "auto_stop_after_job": true,
+      "scenes": [
+        {
+          "scene_id": "sc_01_hook",
+          "slug": "hook_mom_two_minute_ritual",
+          "beat_type": "talking_head",
+          "anchor_asset": "adaeze_anchor_a.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "As busy moms we care for everyone else first, and our own body confidence routine disappears overnight.",
+          "visual_context": "Adaeze on her sunlit shaded porch wearing the plunging cream ribbed wrap top showcasing a very visible full curvy bustline.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_02_pain_broll",
+          "slug": "tank_before_after_proof",
+          "beat_type": "broll_montage",
+          "duration_s": 6.0,
+          "spoken_text": "When life gets busy, complicated steps never last\u2014what actually works is a calm two-minute habit right at home.",
+          "visual_context": "Beige tank top before-and-after bust lift and fullness transformation.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "tea_glass_clean.jpg",
+          "use_static_broll": true
+        },
+        {
+          "scene_id": "sc_03_relatable",
+          "slug": "relatable_morning_calm",
+          "beat_type": "talking_head",
+          "anchor_asset": "adaeze_anchor_a.jpg",
+          "duration_s": 6.5,
+          "spoken_text": "Two quiet minutes every day was all it took for me to start feeling comfortable and proud in fitted dresses again.",
+          "visual_context": "Adaeze smiling softly on her shaded porch in the deep plunging cream wrap top, natural eye contact.",
+          "camera_move": "static_mcu"
+        },
+        {
+          "scene_id": "sc_04_solution_broll",
+          "slug": "product_reveal_shelf",
+          "beat_type": "broll_montage",
+          "duration_s": 6.5,
+          "spoken_text": "Keeping Andrew Wellness Breast Enlargement Herbal Tea and Cream on my shelf makes staying consistent effortless.",
+          "visual_context": "Clean white studio bundle of Andrew Wellness Tea pouch and Cream jar.",
+          "camera_move": "slow_pan",
+          "broll_asset": "02_clean_white_bg_bundle.png",
+          "use_static_broll": true,
+          "benefit_pill": "2-Minute Daily Habit"
+        },
+        {
+          "scene_id": "sc_05_product_hold",
+          "slug": "product_hold_ritual",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "adaeze_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "One soothing herbal tea cup in the morning, and gentle lifting cream massage each night\u2014zero messy oils.",
+          "visual_context": "Adaeze on the shaded porch wearing the plunging cream wrap top holding the Tea pouch and Cream jar clearly beside her bust.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Morning Tea + Cream"
+        },
+        {
+          "scene_id": "sc_06_routine_broll",
+          "slug": "buyer_feedback_broll",
+          "beat_type": "broll_montage",
+          "duration_s": 6.0,
+          "spoken_text": "Real women everywhere are sharing their fuller, firmer transformation photos within just a few weeks.",
+          "visual_context": "Real customer WhatsApp feedback screenshot showing fuller lifted results.",
+          "camera_move": "gentle_push_in",
+          "broll_asset": "ritual_01_sipping_tea_cream_dress.jpg",
+          "use_static_broll": true,
+          "benefit_pill": "Real Customer Love"
+        },
+        {
+          "scene_id": "sc_07_cta",
+          "slug": "cta_vanity_order",
+          "beat_type": "talking_head_product",
+          "anchor_asset": "adaeze_anchor_b.jpg",
+          "duration_s": 6.0,
+          "spoken_text": "Ready to reclaim your confidence? Tap the link below now\u2014free delivery nationwide and pay on delivery!",
+          "visual_context": "Adaeze smiling warmly on the porch holding the Andrew Wellness set cleanly.",
+          "camera_move": "static_mcu",
+          "benefit_pill": "Tap Link Below"
+        }
+      ]
+    }
+  ]
+}

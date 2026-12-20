@@ -1,0 +1,119 @@
+{
+  "design_principles": {
+    "clean_plate_first": true,
+    "min_horizontal_margin_px_at_1080": 70,
+    "typography": {
+      "headline_font": "Poppins-Bold",
+      "body_font": "Poppins-Regular",
+      "accent_italic_serif_font": "CormorantGaramond-Italic",
+      "accent_words_per_headline": [1, 3],
+      "max_headline_words": 8,
+      "max_supporting_words": 20,
+      "max_supporting_lines": 3
+    },
+    "color_system": {
+      "rule": "strict_3_color_brand_sheet",
+      "slots": ["main_bg", "light_surface", "single_accent"],
+      "default_palette": {
+        "main_bg": "#14161D",
+        "light_surface": "#F5F2EC",
+        "single_accent": "#F0622A"
+      },
+      "banned": ["emojis", "muddy_gradient_washes", "stock_photo_look", "cluttered_overlays"]
+    },
+    "question_chain_copy": {
+      "slide_1": "Open a strong curiosity/pain question",
+      "middle_slides": "Answer previous slide's question, end by opening next question",
+      "one_idea_per_slide": true,
+      "final_slide": "Answer final question + explicit CTA"
+    }
+  },
+  "archetypes": {
+    "comparison_us_vs_them": {
+      "label": "Us vs. Them Comparison",
+      "best_for": ["objection_crushing", "retargeting"],
+      "recommended_ratios": ["4:5", "1:1"],
+      "layout": "Top mixed-type headline + left winner column (green checks) vs right muted competitor column (crosses) + bottom pill CTA"
+    },
+    "before_after_split": {
+      "label": "50/50 Before & After Split",
+      "best_for": ["transformation_proof", "skincare", "wellness"],
+      "recommended_ratios": ["4:5", "1:1"],
+      "layout": "50/50 split transformation + floating benefit bullets + bottom-left product anchor + CTA"
+    },
+    "benefit_anatomy_callouts": {
+      "label": "Benefit Anatomy Callouts",
+      "best_for": ["product_education", "cold_traffic"],
+      "recommended_ratios": ["4:5", "1:1"],
+      "layout": "Centered hero product on pedestal/burst/smear + 3-5 callout pills + daily cost or active-dose pill"
+    },
+    "trust_proof_stack": {
+      "label": "Trust & Proof Stack",
+      "best_for": ["social_proof", "skeptical_buyers"],
+      "recommended_ratios": ["4:5", "1:1"],
+      "layout": "Left-third product anchor + right two-thirds stacked 4-5 trust badges or 5-star review card"
+    },
+    "visual_metaphor_awkward_moment": {
+      "label": "Visual Metaphor / Awkward Moment",
+      "best_for": ["pattern_interrupt", "cold_traffic"],
+      "recommended_ratios": ["4:5", "9:16"],
+      "layout": "Cover-the-headline test scene dramatizing the awkward moment before purchase + <=6-word top hook"
+    },
+    "hero_editorial_type": {
+      "label": "Hero Editorial Typography",
+      "best_for": ["brand_authority", "luxury_skincare"],
+      "recommended_ratios": ["4:5", "9:16"],
+      "layout": "Deep luxury backdrop + macro texture swirl + oversized sans headline with italic serif accent"
+    },
+    "scrapbook_native_ugc": {
+      "label": "Scrapbook / Native UGC Flatlay",
+      "best_for": ["native_feed_blend", "organic_feel"],
+      "recommended_ratios": ["4:5", "9:16"],
+      "layout": "Overhead hands-in-frame flatlay + native callout tags or iPhone-note aesthetic"
+    },
+    "offer_bundle_collage": {
+      "label": "Offer & Bundle Value Stack",
+      "best_for": ["direct_response_promo", "bofu"],
+      "recommended_ratios": ["4:5", "1:1"],
+      "layout": "Value-stack headline + crisp price/discount pill + bundle hero + high-contrast CTA"
+    },
+    "humor_surreal_pain_point": {
+      "label": "Humor / Surreal Pain-Point Interrupt",
+      "best_for": ["scroll_stop", "grooming_skincare"],
+      "recommended_ratios": ["4:5", "1:1"],
+      "layout": "Surreal visual metaphor dramatizing daily annoyance + speech bubble + blunt ALL-CAPS hook + product bottles + usage disclaimer"
+    },
+    "editorial_in_skin_typography": {
+      "label": "Editorial In-Skin / Surface Typography",
+      "best_for": ["serum_skincare", "editorial_meta_ads"],
+      "recommended_ratios": ["4:5"],
+      "layout": "Cream/serum physically spelling short hook on skin/surface + bottom active-dose spec overlay + bottle/capsules"
+    },
+    "skincare_editorial_hero": {
+      "label": "Skincare Editorial Hero + Macro Swirl",
+      "best_for": ["beauty_d2c", "2x2_creative_testing"],
+      "recommended_ratios": ["4:5", "1:1"],
+      "layout": "Top-center brand wordmark + mixed sans/italic-serif headline + model or diverse hands holding product + macro gel/serum swirl + curved tagline badge + pill CTA"
+    },
+    "supplement_trust_grid": {
+      "label": "Supplement Trust & Lifestyle Grid",
+      "best_for": ["supplements", "wellness_2x2_testing"],
+      "recommended_ratios": ["4:5", "1:1"],
+      "layout": "Clean lifestyle/activewear/capsule hero + mixed sans/italic-serif headline + 5-star rating + high-contrast pill CTA"
+    },
+    "editorial_carousel_pack": {
+      "label": "Editorial 1080x1350 Carousel Pack",
+      "best_for": ["education", "case_study", "organic_to_paid"],
+      "recommended_ratios": ["4:5"],
+      "subtypes": [
+        "comparison",
+        "framework",
+        "list",
+        "story_lesson",
+        "launch_offer",
+        "cover_variants"
+      ],
+      "layout": "70px margins + handle + slide counter (1/N) + footer + swipe arrow + 3-color brand sheet + UI micro-pills (AI ON, STEP X, SKILL 01, toast)"
+    }
+  }
+}

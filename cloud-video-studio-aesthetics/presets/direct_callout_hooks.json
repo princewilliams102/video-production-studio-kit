@@ -1,0 +1,35 @@
+{
+  "creative_directive": "Direct, unfiltered Problem-Callout opening hook in the first 3 seconds: explicitly call out breast sagging / volume loss after childbirth or weight loss and promise visible size, fullness, and firmness recovery (e.g., 'If your breast don sag after childbirth or weight loss, come see how babes are getting it back bigger, fuller, and firmer...').",
+  "hooks": [
+    {
+      "id": "dc_postpartum_weightloss_pidgin",
+      "angle": "postpartum_and_weightloss",
+      "tone": "nigerian_pidgin_direct",
+      "hook_line": "If your breast don sag after childbirth or weight loss, come see how babes are getting it back bigger, fuller, and firmer without surgery."
+    },
+    {
+      "id": "dc_postpartum_soft_callout",
+      "angle": "postpartum_recovery",
+      "tone": "nigerian_english_direct",
+      "hook_line": "If childbirth or breastfeeding left your breasts flat, soft, or sagging, watch how babes are getting their chest bigger, fuller, and firmer naturally."
+    },
+    {
+      "id": "dc_weightloss_deflation_callout",
+      "angle": "post_weightloss",
+      "tone": "nigerian_english_direct",
+      "hook_line": "Wait—lost weight and noticed your chest flattened out or started sagging? Come see how babes are getting it back bigger, fuller, and firmer."
+    },
+    {
+      "id": "dc_owambe_fitted_top_callout",
+      "angle": "fitted_dress_confidence",
+      "tone": "nigerian_pidgin_warm",
+      "hook_line": "Tired of stuffing double padded bras because your chest don fall flat? See how babes are getting it back bigger, fuller, and firmer for fitted tops."
+    },
+    {
+      "id": "dc_inside_out_combo_callout",
+      "angle": "tea_and_cream_mechanism",
+      "tone": "nigerian_english_direct",
+      "hook_line": "If your breasts lost size or started sagging after baby or dieting, this two-part herbal tea and cream routine is how babes get it bigger, fuller, and firmer."
+    }
+  ]
+}

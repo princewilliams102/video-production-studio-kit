@@ -1,0 +1,132 @@
+{
+  "catalog_version": "2026-12-06",
+  "swipe_entries": [
+    {
+      "id": "x_olaitan_rodiah_20261206",
+      "source_url": "https://x.com/OlaitanRodiah/status/2129490791202476446",
+      "creator_handle": "@OlaitanRodiah",
+      "posted_date": "2026-12-06",
+      "category": "ecommerce_static_meta_ads",
+      "ads": [
+        {
+          "brand": "Cyperus Rotundus Oil",
+          "archetype": "benefit_anatomy_callouts",
+          "hook": "Give your underarms a *break* from the razor.",
+          "supporting_copy": "A few drops twice a day help hair grow back slower and finer.",
+          "principles": ["mixed_sans_italic_serif", "hand_holding_dropper_lifestyle", "real_problem_framing"]
+        },
+        {
+          "brand": "Cyperus Rotundus Oil",
+          "archetype": "humor_surreal_pain_point",
+          "hook": "UNDERARM STUBBLE BACK BY NOON?",
+          "supporting_copy": "This oil helps hair grow back slower and finer. *Results vary with twice-daily use.",
+          "principles": ["surreal_visual_metaphor_screaming_face", "speech_bubble_HELP", "compliance_disclaimer"]
+        },
+        {
+          "brand": "Codeage Liposomal Glutathione",
+          "archetype": "editorial_in_skin_typography",
+          "hook": "it's like a serum, for your cells.",
+          "supporting_copy": "Codeage helps your skin glow from the inside. / 500mg Setria glutathione, liposomal form.",
+          "principles": ["cream_written_on_skin", "dosage_spec_overlay", "bottle_plus_capsules_anchor"]
+        },
+        {
+          "brand": "Codeage Liposomal Glutathione",
+          "archetype": "trust_proof_stack",
+          "hook": "A better answer than *'it's just my age.'*",
+          "supporting_copy": "Your body makes less glutathione as you get older. Two capsules a day helps top it back up.",
+          "principles": ["clean_gray_portrait_testimonial", "mixed_sans_italic_serif", "fda_disclaimer_footer"]
+        }
+      ]
+    },
+    {
+      "id": "x_mimi_the_designer_medicube_20261205",
+      "source_url": "https://x.com/MimiTheDesigner/status/2129286581928317119",
+      "creator_handle": "@MimiTheDesigner",
+      "ig_handle": "@utk_graphics",
+      "posted_date": "2026-12-05",
+      "category": "editorial_carousel_and_ai_ad_workflow",
+      "archetype": "editorial_carousel_pack",
+      "canvas": "1080x1350",
+      "palette": {
+        "main_bg": "#14161D",
+        "light_surface": "#F5F2EC",
+        "single_accent": "#F0622A"
+      },
+      "carousel_slides_summary": [
+        "1/9 Cover: 'If Medicube *hired me,* here's the ad I'd create.' + AI ON pill + 'Your ad is ready' toast + swipe arrow",
+        "2/9 Step 1 Product: 'I started with the serum.' (real phone photo, label facing camera)",
+        "3/9 Step 2 Model: 'Then I picked my model.' (consistent AI model, same face in every ad)",
+        "4/9 AD 1 Macro: 'My skin asked for calm. *This is it.*' + callout pills",
+        "5/9 AD 2 Routine: 'One drop. Calm skin, every night.' + 'Shop now ->' CTA button",
+        "6/9 AD 3 Product Hero: 'Dedicated to *real results.*' (bottle + box on wet stone in shallow water)",
+        "7/9 Process: 'How I made these *with AI.*' (5 numbered steps)",
+        "8/9 Animation: 'Then I made *her move.*' (0:06 video preview thumbnail)",
+        "9/9 CTA: 'Want to learn how to *create all this?*' + topic pills + pinned comment CTA"
+      ],
+      "prompt_pack_principles": [
+        "strict_3_color_brand_sheet_no_gradients_no_emojis",
+        "70px_min_horizontal_margins",
+        "heavy_sans_plus_italic_serif_1_to_3_accent_words",
+        "question_chain_narrative_flow",
+        "max_8_word_headline_max_20_word_support_max_3_lines",
+        "6_carousel_archetypes_comparison_framework_list_story_launch_cover"
+      ]
+    },
+    {
+      "id": "x_abedny_manyo_20261205",
+      "source_url": "https://x.com/Abedny477177896/status/2129279644092240290",
+      "creator_handle": "@Abedny477177896",
+      "posted_date": "2026-12-05",
+      "category": "skincare_static_ads_and_2x2_grid",
+      "archetype": "skincare_editorial_hero",
+      "ads": [
+        {
+          "brand": "manyo (Azulene Hyaluronic 2X Soothing Gel Cream)",
+          "hook": "Let your skin feel the *Difference.*",
+          "principles": ["top_brand_wordmark", "hands_holding_tube_plus_gel_swirl", "curved_tagline_badge"]
+        },
+        {
+          "brand": "manyo (Glutathione Dark Spot)",
+          "hook": "Your Skin Called. *It Wants Better Care.*",
+          "principles": ["monochrome_brand_backdrop", "model_with_cheek_pad_plus_jar", "curved_tagline_badge"]
+        },
+        {
+          "brand": "manyo (Pure Soybean Cleansing Oil & Cleanser)",
+          "hook": "Goodbye Dull Skin. Hello Fresh Glow! / Don't just cleanse. *Transform your routine.*",
+          "principles": ["2x2_ad_grid_collage", "split_white_color_layout", "mixed_sans_italic_serif"]
+        }
+      ]
+    },
+    {
+      "id": "x_abedny_olemptogy_skinn_20261204",
+      "source_url": "https://x.com/Abedny477177896/status/2128817740882268305",
+      "creator_handle": "@Abedny477177896",
+      "posted_date": "2026-12-04",
+      "category": "supplement_and_skincare_2x2_ad_grids",
+      "ads": [
+        {
+          "brand": "OLEMPHOGY",
+          "archetype": "supplement_trust_grid",
+          "hooks": [
+            "Small Habits. A More Intentional You.",
+            "Your Health Deserves *A Smarter Formula.*",
+            "Meet A Smarter Approach To *Berberine.*",
+            "The New Standard In Daily Wellness."
+          ],
+          "principles": ["2x2_multi_angle_grid", "5_star_rating_badge", "pill_cta_button", "lifestyle_plus_capsule_closeup"]
+        },
+        {
+          "brand": "SKINN",
+          "archetype": "skincare_editorial_hero",
+          "hooks": [
+            "Tired of Skincare that *doesn't deliver?*",
+            "Your Glow Shouldn't Need A Filter.",
+            "Stop Hiding. Start Glowing.",
+            "Beauty has no shade limit."
+          ],
+          "principles": ["ice_blue_palette_consistency", "ORDER_NOW_pill_cta", "cream_swipe_on_cheek", "5_diverse_hands_swatch"]
+        }
+      ]
+    }
+  ]
+}
