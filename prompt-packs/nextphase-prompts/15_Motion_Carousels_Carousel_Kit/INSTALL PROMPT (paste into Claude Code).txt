@@ -1,0 +1,44 @@
+MOTION CAROUSELS: a free Claude Code skill
+
+Instagram carousels where EVERY slide moves. Each slide is a looping 1080×1350 video with soft original music,
+made in code on your own computer. There are four types:
+  A · Topic carousel: give it a topic and get 4–6 slides of bold motion design.
+  B · Your carousel, alive: your finished slide images start moving. The design stays exactly the same.
+  C · Brand world 2D: one continuous drawn scene across every slide, so things cross the edges as people swipe.
+  D · Brand world 3D: your products star in one 3D set, with cut-outs, 3D models, lights and music that grows with
+      each swipe.
+
+What's in this folder:
+  • motion-carousels-skill.zip  → the skill (download this; don't unzip it)
+  • the preview video(s)        → what it makes
+
+Cost: $0. Everything runs on your computer with free tools. Paid AI product shots are optional and only happen if you
+ask for them and approve the exact cost. The only other cost is your Claude usage.
+Needs: Claude Code, Node.js 22+, ffmpeg, Google Chrome and Python. Claude installs anything missing for free.
+
+HOW TO INSTALL (5–10 minutes)
+1. Download the zip. Don't unzip it.
+2. Open Claude Code (in any folder).
+3. Copy everything between the lines below, paste it into Claude Code, and press Enter.
+
+------------------------------------------------------------ copy from here
+Install my free "motion-carousels" Claude Code skill, make sure it works, then ask me what carousel I want to make.
+
+1. FIND IT. I downloaded "motion-carousels-skill.zip" (probably from Skool or Google Drive). Look in ~/Downloads first, then ~/Desktop. It may be a .zip, a folder, or a .zip inside another .zip; unzip into a temporary folder as needed. The right folder has a SKILL.md that starts with "name: motion-carousels". If you can't find it, ask me where it is.
+
+2. INSTALL IT to ~/.claude/skills/motion-carousels/ (on Windows: %USERPROFILE%\.claude\skills\motion-carousels). If that folder already exists, move the old one OUT of the skills folder first, to ~/.claude/skill-backups/motion-carousels-<today's date> (a backup left inside ~/.claude/skills/ loads as a duplicate skill). Copy the whole folder, then run: chmod +x ~/.claude/skills/motion-carousels/scripts/*.sh ~/.claude/skills/motion-carousels/engines/*/scripts/*
+
+3. SET UP AND TEST. Run  bash ~/.claude/skills/motion-carousels/scripts/setup.sh  until it prints "All set". If something is missing, install it the free, official way for my computer (Node.js LTS from nodejs.org or Homebrew; ffmpeg with Homebrew, winget or apt; Python from python.org; Chrome from google.com/chrome). Ask me before any step that needs my password. Then run  bash ~/.claude/skills/motion-carousels/scripts/selftest.sh  until it prints "SELFTEST PASSED", and look at the contact sheets it names yourself.
+
+4. SHOW ME. Open the demo carousels the self-test made in ~/motion-carousels/ (the MP4s and the HTML previews) so I can see all the types.
+
+5. ASK ME WHAT TO MAKE. Read ~/.claude/skills/motion-carousels/SKILL.md and follow it: ask me which type I want (topic carousel, bring my own carousel to life, brand world 2D, brand world 3D) with your recommendation, then follow that engine's ENGINE.md: ask its intake questions in ONE message with defaults, show me the plan on one screen and ask "Build it?", build it in ~/motion-carousels/<short-name>/, check every slide yourself, render the MP4s with sound, open them for me, and write the caption.
+
+Rules: keep everything $0 unless I ask for paid AI images and approve the exact cost first. Ask before anything that needs my password or a big download. Don't change anything outside ~/.claude/skills/motion-carousels, ~/.claude/skill-backups, ~/motion-carousels and the free tools above. At the end, tell me how to start next time (just ask for a motion carousel in any new Claude Code session) and remind me to start a new Claude Code session so the skill loads by itself.
+------------------------------------------------------------ to here
+
+AFTER INSTALLING (in a new session), TRY:
+- "Make me a motion carousel about the 3 pricing mistakes that keep freelancers broke."
+- "Bring my carousel to life: ~/Desktop/my-carousel/ (01.png – 06.png). Make the cover hit hard."
+- "Make a 6-slide motion carousel for my bakery's new sourdough drop."
+- "Make a 3D product carousel for my sneaker brand. My product photos are in ~/Desktop/sneakers/."

@@ -1,0 +1,20 @@
+Copy everything between the two lines and paste it into Claude Code.
+------------------------------------------------------------
+Install the free "SensBlox Style" Claude Code skill for me. It makes narrated vertical (9:16) Roblox-style story shorts: blocky avatars with drawn faces in big, moody 3D worlds (sunset, fog, lanterns, night), fast cuts, one word at a time on screen, rendered in Blender on my computer with a voice, music and captions made in code. It all runs on my computer: the only paid part is optional (new characters made with Higgsfield credits, and it always asks me first).
+
+1. FIND IT. I downloaded it from Skool / Google Drive. Look in ~/Downloads first, then ~/Desktop, for anything named like "sensblox-style-skill" (a .zip or a folder). If it's a zip, unzip it into a new temporary folder. Find the folder sensblox-style whose SKILL.md has "name: sensblox-style" at the top. If you can't find it, ask me where it is.
+
+2. INSTALL IT to ~/.claude/skills/sensblox-style/ (on Windows: C:\Users\<me>\.claude\skills\sensblox-style\). If that folder already exists, rename the old one to sensblox-style.backup-<today's date> first. Copy the whole folder: SKILL.md, README.md, LICENSE, scripts/, blender/, template/, reference/ and assets/.
+
+3. CHECK BLENDER. It needs Blender 5 (free). If Blender isn't installed, tell me to download Blender 5.2 LTS from https://www.blender.org/download/lts/ (Mac: open the .dmg and drag Blender into Applications; Windows: run the installer, or: winget install BlenderFoundation.Blender) and wait until I say it's done.
+
+4. SET IT UP: run  node ~/.claude/skills/sensblox-style/scripts/run.mjs setup  and keep going until it prints "All set". It makes its own private Python and downloads the voice and the word-timing model: about 1.2 GB and 5-10 minutes the first time (Zelva Style, SensBlox Style and Zack D. Films Style share it, so a second one downloads nothing). If it says something is MISSING (ffmpeg, Node or Blender), tell me the one command it prints (Mac: brew install ffmpeg node, Windows: winget install Gyan.FFmpeg OpenJS.NodeJS) and run it only after I say yes. Then run setup again.
+
+5. TEST IT: run  node ~/.claude/skills/sensblox-style/scripts/run.mjs selftest  (1-2 minutes). It must end with "SELFTEST PASSED". If it fails, read the error, fix what's on my side (a missing tool, a setup step) and run it again. Don't change the skill's code.
+
+6. TELL ME in plain words what you installed and where. Then tell me to start a NEW session so the skill loads, and to say:
+"make me a SensBlox Style story about <my idea>"
+Warn me that Blender renders every frame: on a 16 GB Mac about 5 seconds a frame, so a 30-second short takes 1-1.5 hours.
+
+Rules: don't change anything outside ~/.claude/skills/sensblox-style, ~/.cache/shorts3d-kit and ~/.cache/huggingface (the word-timing model), except installing the free tools step 4 needs, after I say yes. Never post, send, publish or upload anything during setup.
+------------------------------------------------------------

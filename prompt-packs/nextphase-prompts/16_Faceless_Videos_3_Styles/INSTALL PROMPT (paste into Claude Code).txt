@@ -1,0 +1,47 @@
+FACELESS VIDEOS: a free Claude Code skill
+
+Narrated faceless videos for YouTube, TikTok, Reels and Shorts. Everything is drawn or built in code on your own
+computer, with a local AI voice. There are three ready styles:
+  1 · Lamplit Ink: a hand-inked cartoon survival story in 9:16. It's a "Part 1" series with a beanie stick-figure
+      hero, real numbers on cream cards, a creepy thread and a cliffhanger.
+  2 · Red Ghost: a ~30 s crime-reconstruction horror short. Glowing ember-red faceless people move through a dim 3D
+      room, with yellow captions and a whispered phone voice. 9:16 and 16:9.
+  3 · Sunlit Explainer: a ~30 s 3D history explainer with stylized 3D people in low warm sun, fast cuts and a music
+      drop on the reveal. 16:9.
+
+What's in this folder:
+  • faceless-videos-skill.zip       → the skill (download this; don't unzip it)
+  • Preview - all 3 styles.mp4      → what it makes
+
+Cost: $0. It uses no AI images, no AI video, no API keys and no credits. The voice, word timing, pictures, music and
+render all run on your computer with free tools. The only cost is your Claude usage.
+Needs: Claude Code, Node.js 22+, ffmpeg, Google Chrome and ~1 GB of disk for the voice and Whisper models. Claude
+installs anything missing for free. A Mac with Apple Silicon is the smoothest; Windows and Linux work with Chrome
+installed.
+
+HOW TO INSTALL (5–10 minutes)
+1. Download the zip. Don't unzip it.
+2. Open Claude Code (in any folder).
+3. Copy everything between the lines below, paste it into Claude Code, and press Enter.
+
+------------------------------------------------------------ copy from here
+Install my free "faceless-videos" Claude Code skill, make sure it works, then ask me what video I want to make.
+
+1. FIND IT. I downloaded "faceless-videos-skill.zip" (probably from Skool or Google Drive). Look in ~/Downloads first, then ~/Desktop. It may be a .zip, a folder, or a .zip inside another .zip; unzip into a temporary folder as needed. The right folder has a SKILL.md that starts with "name: faceless-videos". If you can't find it, ask me where it is.
+
+2. INSTALL IT to ~/.claude/skills/faceless-videos/ (on Windows: %USERPROFILE%\.claude\skills\faceless-videos). If that folder already exists, move the old one OUT of the skills folder first, to ~/.claude/skill-backups/faceless-videos-<today's date> (a backup left inside ~/.claude/skills/ loads as a duplicate skill). Copy the whole folder, then run: chmod +x ~/.claude/skills/faceless-videos/scripts/*.sh ~/.claude/skills/faceless-videos/scripts/py ~/.claude/skills/faceless-videos/scripts/music/*.sh
+
+3. SET UP AND TEST. Run  bash ~/.claude/skills/faceless-videos/scripts/setup.sh  until it prints "All set". If something is missing, install it the free, official way for my computer (Node.js LTS from nodejs.org or Homebrew; ffmpeg with Homebrew, winget or apt; Chrome from google.com/chrome). Ask me before any step that needs my password. Then run  bash ~/.claude/skills/faceless-videos/scripts/selftest.sh  (5–8 minutes) until it prints "SELFTEST PASSED", and look at the contact sheets it names yourself.
+
+4. SHOW ME. Open the three 4-second test clips the self-test made in ~/faceless-videos/_selftest/ (one per style) so I can see and hear each style.
+
+5. ASK ME WHAT TO MAKE. Read ~/.claude/skills/faceless-videos/SKILL.md and follow it: ask me which style I want (Lamplit Ink story cartoon, Red Ghost horror reconstruction, Sunlit 3D explainer) with your recommendation, ask your intake questions in ONE message with defaults, show me the script and shot plan on one screen and ask "Build it?", then build it in ~/faceless-videos/<short-name>/, check every shot yourself, render the MP4 with voice, music and sound, open it for me, and write the title and caption.
+
+Rules: keep everything $0 and local. Never generate images or video with AI. Ask before anything that needs my password or a big download (the optional ACE-Step music is ~15 GB). Don't change anything outside ~/.claude/skills/faceless-videos, ~/.claude/skill-backups, ~/faceless-videos, ~/.faceless-videos and the free tools above. At the end, tell me how to start next time (just ask for a faceless video in any new Claude Code session) and remind me to start a new Claude Code session so the skill loads by itself.
+------------------------------------------------------------ to here
+
+AFTER INSTALLING (in a new session), TRY:
+- "Make a faceless story video: what would you do if you got stuck in an elevator for 3 days? Part 1."
+- "Make a Red Ghost horror short about a babysitter who keeps hearing the baby monitor at 3 A.M."
+- "Make a 3D explainer about why road workers wear orange vests."
+- "Make a faceless video about the invention of the seatbelt, in whichever style fits best."

@@ -1,0 +1,35 @@
+CAROUSEL GENERATOR — 60-second install
+(You only do 4 things. Claude does the rest.)
+
+────────────────────────────────────────────────────────
+1) UNZIP this kit.
+
+2) DRAG the two folders — ".claude" and "carousel" — into your project folder
+   (an empty folder is fine). It should look like:
+       your-project/
+         ├── .claude/         ← the skill
+         └── carousel/        ← assets, scripts, knowledge
+
+3) ONE-TIME setup (in a terminal, inside your project):
+       pip install playwright requests python-dotenv
+       playwright install chromium
+   Then add your kie.ai API key: rename ".env.example" to ".env" and paste your key
+   (get one at https://kie.ai/api-key). That's the only key you need — no Higgsfield.
+
+4) Open Claude Code in your project. Open "PASTE THIS INTO CLAUDE CODE.txt",
+   copy everything, and paste it into the Claude Code terminal.
+
+That's it. Claude will ask you ~5 quick questions, show you a plan, and after you
+say "go" it builds the whole carousel and saves it to  carousel/output/.
+────────────────────────────────────────────────────────
+
+WHAT'S INSIDE (you don't need to touch these — they're for Claude):
+  carousel/assets/carousel-style-reference.png  → the ONE style reference (the look)
+  carousel/assets/mascots/                      → ready mascot cutouts
+  carousel/knowledge/                           → the hooks, CTAs, structure, etc. Claude follows
+  carousel/scripts/                             → the render pipeline
+  .claude/skills/carousel/SKILL.md              → the skill Claude runs
+
+WANT A DIFFERENT LOOK? Replace carousel-style-reference.png with your own style sheet
+(only ever ONE file). To make your own sheet, ask Claude: "help me make a new style
+sheet from this image" and paste an image you like.

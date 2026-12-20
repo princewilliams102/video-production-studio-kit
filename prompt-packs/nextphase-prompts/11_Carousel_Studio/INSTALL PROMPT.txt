@@ -1,0 +1,46 @@
+HOW TO INSTALL (about 2 minutes)
+1. Download carousel-studio.zip from the Google Drive.
+2. Make a new folder on your computer (call it "carousel") and drag the zip into it.
+3. Open Claude Code in that folder.
+4. Copy everything between the two lines below, paste it into Claude Code, and press Enter.
+
+------------------------------------------------------------ copy from here
+
+Install the free "Carousel Studio" skill for me and set it up properly.
+
+1. FIND THE ZIP. Look in this folder first for "carousel-studio.zip", then in ~/Downloads and ~/Desktop. It may be
+   inside another zip (Google Drive sometimes wraps downloads). Unzip into a temporary folder until you find the folder
+   called "carousel-studio" whose SKILL.md starts with "name: carousel-studio". If you can't find it, ask me where it is.
+
+2. INSTALL IT HERE. Copy that whole "carousel-studio" folder to ./.claude/skills/carousel-studio/ inside THIS folder
+   (create .claude/skills if it doesn't exist). If a carousel-studio folder is already there, rename the old one to
+   carousel-studio.backup-<today's date> first. Keep everything inside it: SKILL.md, references/, and engines/ with
+   both engines. Then delete the temporary unzip folder (keep the original zip).
+
+3. SET IT UP. Read ./.claude/skills/carousel-studio/SKILL.md, then each engine's ROUTER-NOTES.md, and run their setup
+   and check steps exactly as written (the live-carousel setup.sh and the carousel doctor.py). If something free is
+   missing (Node.js, ffmpeg, Python), install it the free, official way for my computer, and ask me before any step
+   that needs my password. Re-run the checks until both engines say they are ready.
+
+4. ASK ME, in one round of questions:
+   - What's my Instagram handle?
+   - Which style do I want to try first: 100% motion graphics, motion graphics + avatar, or style-sheet reference?
+   Save my answers in this folder's studio-profile.json, as SKILL.md describes.
+
+5. MAKE MY FIRST CAROUSEL. Follow SKILL.md now, in this session: ask me the topic (suggest 3 if I don't have one),
+   plan it, show me the plan, and build it when I say go. Never spend credits or money before telling me the exact
+   cost and waiting for my "go".
+
+6. TELL ME in plain words what you installed and where, what was free and what costs money, and that from now on I can
+   just open Claude Code in this folder and say "make me a carousel". Every time, it will ask me the topic and which
+   style I want.
+
+Rules: keep everything free unless I approve a cost. Don't change anything outside this folder except installing free
+tools the engines need. My photos stay on my computer.
+
+------------------------------------------------------------ to here
+
+THEN TRY
+- "Make me a carousel about why most people quit the gym in February."
+- "Make me a carousel with my avatar about pricing your work."
+- "Make me a style-sheet carousel about 3 hooks that stop the scroll, free version."

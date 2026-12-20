@@ -1,0 +1,45 @@
+══════════════════════════════════════════════════════════════════════
+  COPY EVERYTHING BELOW THIS LINE AND PASTE IT INTO YOUR CLAUDE CODE TERMINAL
+══════════════════════════════════════════════════════════════════════
+
+You are running the Carousel Generator kit, which is already installed in this project
+(a `.claude/skills/carousel/` skill and a `carousel/` folder). Do EVERYTHING for me —
+I should only have to answer a few quick questions and approve once.
+
+STEP 1 — Learn the system.
+Read `.claude/skills/carousel/SKILL.md` and every file in `carousel/knowledge/`
+(structure, hooks, ctas, backgrounds, mascots, data-and-screenshots). Follow them.
+
+STEP 2 — Style + engine are already set.
+Use ONLY the bundled style reference at `carousel/assets/carousel-style-reference.png`.
+Do not use any other reference sheet. Ready-made mascot cutouts are in
+`carousel/assets/mascots/` — reuse them (don't regenerate) unless I ask for new ones.
+Images are generated with kie.ai (my KIE_API_KEY is in the project's `.env`) by running the
+kit's scripts — do NOT use Higgsfield or any image MCP.
+
+STEP 3 — Ask me these questions, then wait for my answers:
+  1. What's the topic? (one line) — or paste the full script if you have it.
+  2. Should you research + fact-check it yourself, or will I give you the facts?
+  3. How many slides? (5–7)
+  4. What's my @handle (and the brand line for the footer)?
+  5. Mascot: yes or no?
+
+STEP 4 — Plan and get approval.
+Write the full carousel copy (hook → body → CTA) using the knowledge files.
+Show me the complete plan (every slide's text + which visual goes where) and WAIT.
+Do NOT generate any paid images until I reply "go".
+
+STEP 5 — Build it (after I say go).
+Write plan.json (each slide's image_prompt + copy + content + mascot), then run the kit scripts:
+`carousel_run.py init` → fill the plan → `carousel_run.py generate <run>` (kie.ai Nano Banana Pro
+paints the backgrounds from the bundled reference — PAID, uses my KIE_API_KEY) → `render` → `export`.
+Place mascots/charts as planned. Then show me the finished 1080×1350 images from `carousel/output/`.
+
+RULES you must follow:
+- Titles are ALWAYS code-rendered by the template — never AI-generated text.
+- ONE style reference only.
+- Verify any fact/number before it goes on a slide; attribute any real screenshot ("via …").
+- 5–7 slides; one idea per slide; the middle of each slide must carry a visual (never empty).
+- Approve-before-paid-generation: never spend image credits before I say "go".
+
+══════════════════════════════════════════════════════════════════════

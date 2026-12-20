@@ -1,0 +1,14 @@
+Install the Carousel Kit into this project, then start my first carousel.
+
+1. Find "Carousel-Kit.zip" (check this folder first, then ~/Downloads, then ~/Desktop).
+   Unzip it and copy its ".claude" and "carousel" folders into the root of THIS project.
+   If this project already has a "carousel" folder or ".claude/skills/carousel", show me
+   what's there and ask before overwriting anything.
+2. Run:  python3 carousel/scripts/doctor.py --fix
+   and keep going until it says READY. If Python itself is missing, tell me exactly what
+   to install and stop.
+3. Read .claude/skills/carousel/SKILL.md and follow it from step 1: ask me your questions
+   (my Instagram, my niche, my topic, whether I have my own photos), show me the style
+   gallery if I don't, and plan the carousel with me.
+
+Don't spend any paid credits without my "go". From next time on I'll just type /carousel.

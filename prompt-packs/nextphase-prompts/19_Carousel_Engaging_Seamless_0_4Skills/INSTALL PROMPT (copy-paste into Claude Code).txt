@@ -1,0 +1,22 @@
+Install the free "4 Carousel Styles" kit (NextPhase) into THIS folder and set it up.
+
+1. FIND IT. Look in this folder first, then ~/Downloads, then ~/Desktop, for anything named like "NextPhase-Carousel-Styles" (a .zip or a folder; unzip into a temporary folder if needed) until you find the folder that contains .claude/skills/carousel/SKILL.md and a carousel/ folder. The .claude folder is hidden in Finder, that's normal. If you can't find it, ask me where it is.
+
+2. COPY IT INTO THIS FOLDER (the folder this Claude Code session is open in):
+   - the 4 skill folders in its .claude/skills/ (carousel, engaging-carousel, seamless-carousel, zero-dollar-carousel) into ./.claude/skills/
+   - its carousel/ folder into ./carousel/
+   If any of those already exist here, show me what's there and ask before overwriting (offer to rename the old one to <name>.backup-<today's date>).
+
+3. STYLE SHEET CAROUSELS: run  python3 carousel/scripts/doctor.py --fix  until it says READY. If Python 3 is missing, tell me exactly what to install and stop.
+
+4. ENGAGING CAROUSEL (the one that talks): run  bash .claude/skills/engaging-carousel/scripts/setup.sh  until it prints "All set". It downloads a free voice that runs on my computer, so give it a few minutes. If Node 22+ or ffmpeg is missing, tell me the one command to install it and ask before running it.
+
+5. SEAMLESS CAROUSEL (one big picture, Mac only): run  bash .claude/skills/seamless-carousel/scripts/setup.sh  until it prints "All set". On Windows or Linux, skip it and tell me it needs a Mac.
+
+6. THE $0 CAROUSEL (no Claude at all, OpenCode + the free GLM 5.3 Flash model) is optional. Ask me: "Do you want me to set up the $0 carousel now too?" If yes, follow .claude/skills/zero-dollar-carousel/SKILL.md (you install OpenCode and pick the model, I only approve).
+
+7. CONNECTORS (optional, I do this part myself, just tell me how in two lines): Higgsfield is only for the PAID style sheet photos (with me in them): Claude → Settings → Connectors → add Higgsfield. It uses credits. Everything else in this kit is $0.
+
+8. TELL ME in plain words: what you installed and where, what's free and what's optional. Then tell me to close this Claude Code session, open a new one in this same folder (so the skills load), type /model and pick Opus, and say "make me a carousel". It will ask which of the 4 styles I want.
+
+Rules: keep everything free unless I say otherwise. Only change things inside this folder, ~/.engaging-carousel, ~/.seamless-carousel and the free tools the setup scripts install. Never post, publish or upload anything during setup.

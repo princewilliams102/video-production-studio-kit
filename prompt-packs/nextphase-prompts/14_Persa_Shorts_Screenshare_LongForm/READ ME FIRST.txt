@@ -1,0 +1,35 @@
+NEXTPHASE — FREE AI VIDEO EDITING SKILLS (Claude Code)
+
+Two free Claude Code skills. Your recording goes in, an edited video comes out, built on your own computer.
+
+1) NextPhase-Screenshare-LongForm.zip  — LONG FORM (YouTube, 16:9)
+   The whole video is staged as a live screen-share call: your camera full frame,
+   then shrinking into a corner card while real websites and "played" screen shares
+   (a scripted cursor clicking through the UI) take the screen, then growing back.
+   A layout change about every 8 seconds, so the frame never sits still for long.
+
+2) NextPhase-Persa-Shorts.zip  — SHORT FORM (Reels / TikTok / Shorts, 9:16)
+   Full-bleed talking head, big one-word captions that hard-cut on every word,
+   your head cut out and placed over the big words, real screen recordings as
+   panels, and an optional warm film grade.
+
+HOW TO INSTALL (about 5 minutes each)
+  1. Download the zip you want. Leave it in your Downloads folder (don't move it).
+  2. Open Claude Code in any folder.
+  3. Open SETUP-PROMPT.txt (it's in this folder AND inside the zip), copy all of it,
+     paste it into Claude Code and press Enter.
+  4. Answer Claude's questions: your niche, dark or bright, your colours
+     (orange, green, blue... or your exact brand hex), font feel, how much research
+     the AI should do for you, and how many tokens you want to spend.
+  5. Claude renders a short preview in YOUR colours to prove it works.
+     Then start a new Claude Code session and say:
+       "Edit ~/Desktop/my-video.mov with nextphase-screenshare"   (long form)
+       "Edit ~/Desktop/my-short.mov with nextphase-persa-shorts"  (short form)
+
+WHAT YOU NEED
+  Claude Code. Everything else is free and the setup prompt installs it for you
+  (Node.js, ffmpeg, Python, Google Chrome). No paid APIs, credits or sign-ups.
+
+NOT INCLUDED
+  Music and sound-effect packs, logos, and footage that belongs to other people.
+  Bring your own, or use the free generated sounds built into the kit.

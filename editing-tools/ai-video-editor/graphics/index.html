@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Video Editor — Motion Graphics Library & Style Explorer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=DM+Sans:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="app-shell">
+  <aside class="control-panel" id="control-panel">
+    <div class="panel-header">
+      <h1>Motion Graphics Lab</h1>
+      <p class="subtitle">Deterministic 1920×1080 templates</p>
+    </div>
+
+    <div class="control-group">
+      <label for="template-select">Template</label>
+      <select id="template-select">
+        <option value="stat-card">Stat Card (Counter)</option>
+        <option value="comparison-split">Comparison Split</option>
+        <option value="timeline-steps">Timeline / Funnel Steps</option>
+        <option value="quote-callout">Kinetic Quote Callout</option>
+        <option value="bar-chart">Animated Bar Chart</option>
+        <option value="quadrant-matrix">2×2 Quadrant Matrix</option>
+      </select>
+    </div>
+
+    <div class="control-group">
+      <label>Color Palette</label>
+      <div class="pill-grid" id="palette-pills">
+        <button data-palette="paper" class="pill active">Paper</button>
+        <button data-palette="obsidian" class="pill">Obsidian</button>
+        <button data-palette="amber" class="pill">Amber</button>
+        <button data-palette="ocean" class="pill">Ocean</button>
+        <button data-palette="coral" class="pill">Coral</button>
+        <button data-palette="mint" class="pill">Mint</button>
+      </div>
+    </div>
+
+    <div class="control-group">
+      <label>Background Texture</label>
+      <div class="pill-grid" id="bg-pills">
+        <button data-bg="grain" class="pill active">Grain</button>
+        <button data-bg="grid" class="pill">Grid</button>
+        <button data-bg="floor-wash" class="pill">Floor Wash</button>
+        <button data-bg="clean" class="pill">Clean</button>
+      </div>
+    </div>
+
+    <div class="control-group">
+      <label>Card Style</label>
+      <div class="pill-grid" id="card-pills">
+        <button data-card="lifted" class="pill active">Lifted</button>
+        <button data-card="lit-edge" class="pill">Lit Edge</button>
+        <button data-card="accent-line" class="pill">Accent Line</button>
+        <button data-card="flat" class="pill">Flat</button>
+      </div>
+    </div>
+
+    <div class="control-group">
+      <label for="font-select">Font Pairing</label>
+      <select id="font-select">
+        <option value="chakra">Chakra Petch + Chakra Petch</option>
+        <option value="editorial">Instrument Serif + Inter</option>
+        <option value="tech">Space Grotesk + JetBrains Mono</option>
+        <option value="clean">DM Sans + Inter</option>
+      </select>
+    </div>
+
+    <div class="control-group row-between">
+      <label for="facecam-toggle">Facecam PiP Slot</label>
+      <input type="checkbox" id="facecam-toggle" />
+    </div>
+
+    <div class="control-group">
+      <label>Timeline (<span id="time-readout">0.00s</span> / <span id="duration-readout">4.00s</span>)</label>
+      <input type="range" id="timeline-scrubber" min="0" max="4" step="0.01" value="0" />
+      <div class="transport-row">
+        <button id="play-btn" class="btn-primary">Play</button>
+        <button id="reset-btn" class="btn-secondary">Reset</button>
+      </div>
+    </div>
+  </aside>
+
+  <main class="stage-wrap">
+    <div class="canvas-stage" id="canvas-stage" data-palette="paper" data-bg="grain" data-card="lifted" data-font="chakra">
+      <div class="bg-layer"></div>
+      <div class="graphic-root" id="graphic-root"></div>
+      <div class="facecam-slot hidden" id="facecam-slot">
+        <span>A-ROLL FACECAM</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="engine.js"></script>
+</body>
+</html>

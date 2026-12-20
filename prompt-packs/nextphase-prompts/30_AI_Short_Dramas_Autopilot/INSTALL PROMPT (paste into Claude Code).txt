@@ -1,0 +1,17 @@
+Copy everything between the two lines and paste it into Claude Code (or OpenCode). In the Claude app you don't need this: go to Settings → Capabilities → Skills and upload the zip.
+------------------------------------------------------------
+Install the free "Drama Autopilot" skill for me. It makes a whole AI short-drama series with Higgsfield, from one line or from nothing. It researches what the top dramas do right now, writes original episodes, makes every episode with Higgsfield Short Drama and joins them into one full-length video.
+
+1. FIND IT. I downloaded it from Skool / Google Drive. Look in ~/Downloads first, then ~/Desktop, for anything named like "drama-autopilot" (a .zip or a folder). If it's a zip, unzip it into a new temporary folder. Find the folder drama-autopilot whose SKILL.md starts with "name: drama-autopilot". If you can't find it, ask me where it is.
+
+2. INSTALL IT to ~/.claude/skills/drama-autopilot/ (on Windows: C:\Users\<me>\.claude\skills\drama-autopilot\). If that folder already exists, rename the old one to drama-autopilot.backup-<today's date> first. Copy the whole folder: SKILL.md and README.md.
+
+3. CHECK THE CONNECTOR. The skill needs the Higgsfield connector (MCP). Check whether Higgsfield tools are available in this session. If they aren't, tell me to go to higgsfield.ai/mcp and follow the steps for Claude Code. Don't connect anything for me.
+
+4. TELL ME in plain words what you installed and where. Then tell me to start a NEW session so the skill loads, and to say one of these:
+- "make me a 4-episode drama, choose everything for me"
+- "a 4-episode revenge drama about a hotel waitress who's secretly the owner's daughter, for YouTube"
+- "make me a vertical drama for TikTok, 6 episodes"
+
+Rules: don't change anything outside ~/.claude/skills/drama-autopilot. Never post, send, publish, upload or generate anything during setup.
+------------------------------------------------------------

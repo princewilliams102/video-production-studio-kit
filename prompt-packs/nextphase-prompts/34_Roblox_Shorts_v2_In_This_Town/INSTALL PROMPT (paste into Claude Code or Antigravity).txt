@@ -1,0 +1,61 @@
+ROBLOX SHORTS v2: a free skill for Claude Code (and Google Antigravity)
+
+Vertical 9:16 Roblox-style animated shorts for YouTube Shorts, TikTok and Reels. Everything is built in code on your own
+computer. There are two formats:
+  1 · In This Town (NEW in v2): a 60-100 second narrated story. "In this town, every lie makes you shrink."
+      A kid tells the story, one word at a time on screen, in a whole 3D town (a pumpkin fair, a backyard, a school, a park,
+      a car lot, a town hall) with classic blocky avatars, a seagull and big scale gags. A free AI voice reads it, and the
+      music and cartoon sound effects are written in code.
+  2 · Block Family: a 30-second "WHEN ..." family-reacts short ("WHEN THERE'S ONE SLICE OF PIZZA LEFT"). The title sits at
+      the top, the family reacts one by one, and the twist lands at the end. No voice.
+The characters, the town, the house and the props are already made and are inside the skill, so you don't have to generate
+any images. The skill also has guardrails built in, a bit like a master prompt: it checks a preview of every step and fixes
+it before moving on, so your characters don't end up inside the ground.
+
+What's in this folder:
+  • roblox-shorts-v2.zip                       → the skill (download this; don't unzip it)
+  • Preview - One Small Lie (30 s).mp4         → what the test makes (the first 30 seconds of the example story)
+  • INSTALL PROMPT                             → this file
+
+Cost: $0. There's no AI video, no image generation and no credits. The voice (Kokoro), the music, the sound effects and the
+render all run on your computer with free tools. Optional: ElevenLabs voices if you have an ElevenLabs account (you give
+it your API key; that uses your ElevenLabs credits). Your Claude or Antigravity usage is the only other cost.
+Needs: Node.js 22+, ffmpeg, Google Chrome (or Microsoft Edge), Python 3.10-3.13 and about 1 GB of disk for the voice model.
+The AI installs anything missing for free. Mac, Windows (no WSL needed) and Linux all work.
+Already have v1? Same steps. The old one is moved to a backup folder and v2 goes in its place.
+Using Google Antigravity instead of Claude Code? Same prompt, plus ONE extra line at the end (see below).
+
+HOW TO INSTALL (5-15 minutes, most of it downloads)
+1. Download the zip. Don't unzip it.
+2. Open Claude Code (in any folder), or Antigravity (open a folder, start a new agent chat, pick the free Gemini 4 Hydrogen).
+3. Copy everything between the lines below, paste it in, and press Enter.
+   In Antigravity, add this line at the end before you press Enter:
+   Also copy the roblox-shorts skill into my Antigravity skills folder.
+   (Antigravity's global skills folder is ~/.gemini/config/skills/ ; on Windows %USERPROFILE%\.gemini\config\skills\ )
+
+------------------------------------------------------------ copy from here
+Install my free "roblox-shorts" skill (version 2: In This Town stories + Block Family shorts), make sure it works, show me the example, then ask me what video I want to make.
+
+1. FIND IT. I downloaded "roblox-shorts-v2.zip" (probably from Skool or Google Drive). Look in ~/Downloads first, then ~/Desktop. It may be a .zip, a folder, or a .zip inside another .zip; unzip into a temporary folder as needed. The right folder has a SKILL.md that starts with "name: roblox-shorts" and says "version: 2", and has the folders scripts, town, template and style. If you can't find it, ask me where it is.
+
+2. INSTALL IT to ~/.claude/skills/roblox-shorts/ (on Windows: %USERPROFILE%\.claude\skills\roblox-shorts). If that folder already exists (for example v1), move the old one OUT of the skills folder first, to ~/.claude/skill-backups/roblox-shorts-<today's date> (a backup left inside ~/.claude/skills/ loads as a duplicate skill). Copy the whole folder. If I'm in Antigravity and asked for it, also copy the same folder to ~/.gemini/config/skills/roblox-shorts/ (Windows: %USERPROFILE%\.gemini\config\skills\roblox-shorts), moving an old one to the same backup folder first.
+
+3. SET UP AND TEST. Everything runs through ONE Node script, the same on Mac, Windows and Linux:
+   Mac / Linux:          node ~/.claude/skills/roblox-shorts/scripts/roblox.mjs setup
+   Windows PowerShell:   node "$env:USERPROFILE\.claude\skills\roblox-shorts\scripts\roblox.mjs" setup
+   Windows cmd:          node "%USERPROFILE%\.claude\skills\roblox-shorts\scripts\roblox.mjs" setup
+   Run setup until it prints "READY". If it lists something MISSING, install it the free, official way for my computer (Node.js LTS from nodejs.org, or winget install OpenJS.NodeJS.LTS; ffmpeg with winget install Gyan.FFmpeg, Homebrew or apt; Python 3.12 from python.org or winget install Python.Python.3.12; Google Chrome from google.com/chrome; Microsoft Edge also works). On Windows, open a NEW terminal after installing something so it's found. Ask me before any step that needs my password. Then run the same command with "selftest" instead of "setup" (a few minutes) until it prints "SELFTEST PASSED". Open the contact sheet it names and look at it yourself.
+
+4. SHOW ME. Open the 30-second example the self-test made (the MP4 path it printed, in ~/roblox-shorts/_selftest/renders/) so I can see and hear it. It's the first 30 seconds of "One Small Lie", the example story inside the skill.
+
+5. ASK ME WHAT TO MAKE. Read the installed SKILL.md and follow it exactly, guardrails included. Ask me in ONE message: In This Town story (narrated, 60-100 s) or Block Family 30 s short; whether I'll paste a story (for example one I made with ChatGPT) or you should write one, and the town's rule; Kokoro voice (free) or ElevenLabs (my API key). Show me the script and the cast on one screen and ask "Build it?". Then build it in ~/roblox-shorts/<short-name>/: render a preview contact sheet after EVERY step, look at it and fix it before moving on (feet on the ground, faces visible, nothing inside walls), render the MP4 with voice, music and sound, check it, open it for me, and write the titles and caption.
+
+Rules: keep everything $0 and local unless I give you my ElevenLabs key. Never generate video. Don't generate images: the characters, town, house and props are already in the skill; if I want a NEW character, give me a prompt for ChatGPT and build it in code from my image. Never copy another creator's script or shots: take the format, write a new story. Keep Roblox logos and Robux out of the video. Don't change anything outside ~/.claude/skills/roblox-shorts, ~/.claude/skill-backups, ~/.gemini/config/skills/roblox-shorts, ~/roblox-shorts, ~/.roblox-shorts and the free tools above. At the end, tell me how to start next time (just ask for a Roblox video in a new chat) and remind me to start a new session so the skill loads by itself.
+------------------------------------------------------------ to here
+
+AFTER INSTALLING (in a new session), TRY:
+- "Make me an In This Town video: in this town, every time you complain, you turn into a grumpy old man. A kid complains about his homework."
+- "Here's my story (I made it with ChatGPT). Make me a video:" and paste the story under it.
+- "Make a Block Family 30-second short: WHEN MOM CALLS YOUR FULL NAME."
+- "Make an In This Town story about a kid who lies about eating the last pie at the fair. Use ElevenLabs for the voices, here's my API key: ..."
+- "Make me 3 story ideas for In This Town, pick the best one and make the video."

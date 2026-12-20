@@ -1,0 +1,19 @@
+Copy everything between the two lines and paste it into Claude Code (or OpenCode).
+------------------------------------------------------------
+Install the free "Viral Animations" Claude Code skill for me. It writes paste-ready kits for 15 and 30-second AI animations in two styles: Animated Movie (the 3D animated feature-film look) and Retro Game (a cutscene from an early-2000s video game).
+
+1. FIND IT. I downloaded it from Skool / Google Drive. Look in ~/Downloads first, then ~/Desktop, for anything named like "viral-animations" (a .zip or a folder). If it's a zip, unzip it into a new temporary folder. Find the folder viral-animations whose SKILL.md starts with "name: viral-animations". If you can't find it, ask me where it is.
+
+2. INSTALL IT to ~/.claude/skills/viral-animations/ (on Windows: C:\Users\<me>\.claude\skills\viral-animations\). If that folder already exists, rename the old one to viral-animations.backup-<today's date> first. Copy the whole folder: SKILL.md, README.md, references/, scripts/, templates/ and assets/.
+
+3. CHECK IT: confirm these files are there: SKILL.md, references/style-animated-movie.md, references/style-retro-game.md, references/examples.md, references/finishing.md, references/higgsfield-connector.md, scripts/finish.py, templates/kit-template.html, and the 3 pictures in assets/ (retro-style-man.jpg, retro-style-grandma.jpg, retro-style-place.jpg).
+
+4. OPTIONAL TOOL: check if ffmpeg is installed (ffmpeg -version). It's only needed for the "finish it" step (music + subtitles). If it's missing, tell me the one command to install it (Mac: brew install ffmpeg, Windows: winget install ffmpeg), but don't install it unless I say yes.
+
+5. TELL ME in plain words what you installed and where. Then tell me to start a NEW session so the skill loads, and to say one of these:
+- "make me a retro game one where I break the spaghetti at my Italian friend's house, starring me" and attach a clear photo of my face
+- "animated movie, 30 seconds, a funny animal documentary, surprise me"
+- or just: "make me a viral animation, surprise me"
+
+Rules: don't change anything outside ~/.claude/skills/viral-animations. Never post, send, publish, upload or generate anything during setup.
+------------------------------------------------------------

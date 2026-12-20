@@ -1,0 +1,33 @@
+Install the free "nextphase-screenshare" Claude Code skill for me, set it up with my colours, and prove it works end to end.
+
+1. FIND IT. I downloaded it (probably from Skool or Google Drive). Look in ~/Downloads first, then ~/Desktop, for anything named like "NextPhase-Screenshare-LongForm". It may be a .zip, a folder, or a .zip inside another .zip. Unzip into a temporary folder as needed until you find skill/nextphase-screenshare/SKILL.md whose first lines say "name: nextphase-screenshare". If you can't find it, ask me where it is.
+
+2. INSTALL IT to ~/.claude/skills/nextphase-screenshare/ (on Windows, do all of this inside WSL). If that folder already exists, rename the old one to nextphase-screenshare.backup-<today's date> first, and copy my old brand/brand.json into the new folder so I keep my theme. Copy the whole skill folder (SKILL.md, brand/, assets/, reference/, scripts/, template/, components/, sfx/), then run: chmod +x ~/.claude/skills/nextphase-screenshare/scripts/*
+
+3. SET UP THE TOOLS: run  bash ~/.claude/skills/nextphase-screenshare/scripts/doctor.sh --install-speech
+   It checks Node.js 22+, ffmpeg and Python 3.9+, and installs the free video renderer, its headless Chrome, GSAP, numpy (in a private folder), the sound effects and the on-device speech-to-text model. If anything says MISSING, install it the free, official way for my computer (Node.js LTS from nodejs.org or Homebrew; ffmpeg with Homebrew, winget or apt; Python from python.org). Ask me before any step that needs my password. Re-run doctor.sh until it prints "All set".
+
+4. ASK ME THESE 8 QUESTIONS as one numbered list, then WAIT for my answers. Do not guess any of them and do not continue until I reply.
+   1) My channel name, my @handle, the niche I'm in, and who watches my videos.
+   2) Ground: bright (warm paper), dark, or classic (plain white)?
+   3) Accent colour: orange, green, blue, purple, pink, red, yellow or teal, or my exact brand hex. Optionally a second brand colour.
+   4) Font feel: clean modern, bold condensed, editorial serif, or a Google Font I name.
+   5) Research, how much should you find on your own? 0 = I bring everything. 1 = light: verify every number and claim, and capture every website or product I mention. 2 = deep: also find real examples, docs and short clips for each point, and flag any clip whose rights are unclear.
+   6) Token budget: lean (cheapest), balanced, or max (best quality, uses the most tokens)?
+   7) Captions on or off? Sound effects on or off? Music on or off?
+   8) Camera card: always on the left, always on the right, or swap sides between shots?
+
+5. SAVE MY THEME. Write my answers with:
+   python3 ~/.claude/skills/nextphase-screenshare/scripts/make-theme.py --json '<my answers as JSON with "filled": true>'
+   The exact keys are in SKILL.md section 0. Then read me the contrast report in plain words. If my accent colour was adjusted so it stays readable on my ground, tell me what changed.
+
+6. SHOW ME. Run:  python3 ~/.claude/skills/nextphase-screenshare/scripts/make-preview.py
+   It renders a 13-second preview in my colours (no recording needed) and opens it. Look at preview-sheet.jpg yourself first and tell me if anything looks off. Ask if I want to change anything; if I do, redo steps 5 and 6.
+
+7. TELL ME in plain words: what you installed and where, that it cost $0, and 3 things I can say next time, for example:
+   - "Edit ~/Desktop/my-video.mov with nextphase-screenshare"
+   - "Re-theme nextphase-screenshare: dark ground, teal accent"
+   - "Edit my latest recording with nextphase-screenshare, lean token mode, captions off"
+   Also remind me to start a new Claude Code session so the skill loads.
+
+Rules: keep everything free (no paid APIs, credits, accounts or sign-ups). Don't change anything outside ~/.claude/skills/nextphase-screenshare, ~/nextphase-screenshare and the free tools listed above. Never publish, post or upload anything.

@@ -1,0 +1,41 @@
+3D DOCUMENTARY (SILVER NOIR): a free Claude Code skill
+
+Cinematic 60-second history documentaries where every shot is a real 3D scene built in code: Wall Street at night in the
+rain, a vault, a magic lantern throwing a real 1904 cartoon on a wall, real certificates and newspapers on a light table,
+a library at 4:45 in the morning, a house in the snow. A black-and-white world where only ONE ink (crimson) marks what the
+narrator is saying, real public-domain archive records laid out in 3D, a 3D cast made from real photographs, a 2.39
+cinema letterbox, rain, snow and dust, depth of field, a soft score and a free local narrator.
+Claude plans the film, builds every scene, LOOKS at its own frames, fixes what is weak, and exports a 1080p MP4.
+Comes with two finished films you can re-render on your own computer: ROCKEFELLER (58 s) and THE PANIC OF 1907 (57 s).
+
+Cost: $0 for the skill, the voice, the music and archive-only films. Everything renders on your computer with free tools.
+Optional: a 3D cast member (the person in 3D, made from their real photographs) is made with Meshy in Higgsfield,
+about 40 to 50 credits per person. The two example films already include theirs.
+Use Opus 5.5 in Claude Code (type /model to switch).
+Needs: Claude Code, Node.js 22+, ffmpeg, Google Chrome, and about 1 GB of disk (the voice and word-timing models download once).
+
+HOW TO INSTALL (5 to 15 minutes, most of it downloads)
+1. Download documentary-3d.zip. Don't unzip it.
+2. Open Claude Code (in any folder) and start a new session.
+3. Copy everything between the lines below, paste it into Claude Code, and press Enter.
+
+------------------------------------------------------------ copy from here
+Install my free "documentary-3d" Claude Code skill, make sure it works, then ask me what film I want to make.
+
+1. FIND IT. I downloaded "documentary-3d" (probably from Skool or Google Drive). Look in ~/Downloads first, then ~/Desktop. It may be a zip, a folder, or a zip inside another zip; unzip into a temporary folder as needed. The right folder has a SKILL.md that starts with "name: documentary-3d" and a scripts folder with setup.sh. If you can't find it, ask me where it is.
+
+2. INSTALL IT to ~/.claude/skills/documentary-3d/ (on Windows, do all of this inside WSL). If that folder already exists, move the old one OUT of the skills folder first, to ~/.claude/skill-backups/documentary-3d-<today's date> (a backup left inside ~/.claude/skills/ loads as a duplicate skill). Copy the whole folder, then run: chmod +x ~/.claude/skills/documentary-3d/scripts/*.sh ~/.claude/skills/documentary-3d/scripts/py
+
+3. SET UP AND TEST. Run  bash ~/.claude/skills/documentary-3d/scripts/setup.sh  until it prints "All set". If something is missing, install it the free, official way for my computer (Node.js LTS from nodejs.org or Homebrew; ffmpeg with Homebrew, winget or apt; Google Chrome from google.com/chrome). Ask me before any step that needs my password. Then run  bash ~/.claude/skills/documentary-3d/scripts/selftest.sh  until it prints "SELFTEST PASSED", and look at the contact sheet it names yourself.
+
+4. SHOW ME. Open the 5-second test clip and the contact sheet so I can see and hear it. Then ask me if I want one of the two example films rendered in full (bash scripts/example.sh morgan-1907 ~/documentary-3d/panic-of-1907, then bash scripts/render.sh ~/documentary-3d/panic-of-1907; a few minutes).
+
+5. ASK ME WHAT TO MAKE. Read ~/.claude/skills/documentary-3d/SKILL.md and follow it. Ask me in ONE message, with defaults: the person or event (a true story), about 60 seconds, the ink (crimson), and whether I want a 3D cast member (needs the Higgsfield CLI and about 40 to 50 credits per person) or archive and code only ($0). Then write the brief from PROMPT-TEMPLATE.md, and do the whole thing without stopping: fact table with sources, narration with the free local voice, the binding shot plan, real public-domain archive records, the scenes, look at the frames and fix what is weak, sound, export. Open the finished film for me and tell me what you made, what it cost, and what is still weak.
+
+Rules: keep everything local. Never generate a picture that pretends to be a real photo or document: real people, documents and places come from real archives (public domain, CC0 or CC BY only), listed with their licences in archive/SOURCES.md. Never spend Higgsfield credits without my OK on the budget, one job per cast member, no re-rolls. Ask me before anything that needs my password. Don't change anything outside ~/.claude/skills/documentary-3d, ~/.claude/skill-backups, ~/documentary-3d and the free tools above. At the end, tell me how to start next time (just ask for a 3D documentary in any new Claude Code session) and remind me to start a new Claude Code session so the skill loads by itself.
+------------------------------------------------------------ to here
+
+AFTER INSTALLING (in a new session), TRY:
+- "Make a 3D documentary about Andrew Carnegie and the Homestead strike, archive only."
+- "Silver Noir 3D documentary: the night the Titanic sank. Ink: crimson. Cast budget 50 credits."
+- Paste THE PROMPT file (the exact prompt that made The Panic of 1907) and change the topic.

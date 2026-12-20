@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.wrangler/
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+.env.local
+.dev.vars
+*.pem
+*.key
+skills/video-recreation-brief/models/
+*.bin

@@ -1,0 +1,44 @@
+ONE PROMPT — MUSIC VIDEO FROM CODE: a free Claude Code skill
+
+Make a full music video where every pixel is drawn in code: no AI images, no AI video, no paid APIs.
+A living-cursor mascot (CURSOR) dances on the beat and lip-syncs your vocal, every shot illustrates the lyric being
+sung with a different motion-graphics technique, and sound effects are synthesised from math.
+No song yet? Claude can write the lyrics with you and make the song for $0 on your own computer (ACE-Step 1.5).
+
+What's in this folder:
+  • one-prompt-music-video-skill.zip  → the skill (download this, don't unzip it)
+  • ONE-PROMPT-song.mp3               → optional: the example song, to rebuild the ONE PROMPT video yourself
+  • ONE PROMPT — lyrics + song prompt → the exact lyrics and style prompt that made the example song
+
+Cost: $0. Everything runs on your computer. The only cost is your Claude usage (a full 2–3 minute video is a big
+build; a 30–60 second one is much lighter).
+Needs: Claude Code, Node.js 22+, ffmpeg, Google Chrome and Python. Claude installs anything missing, free.
+$0 songs also need an Apple Silicon Mac with 16 GB+ RAM or an NVIDIA GPU (6 GB+), and ~15 GB of free disk.
+
+HOW TO INSTALL (5 minutes)
+1. Download the zip (and the mp3 if you want the example). Don't unzip anything.
+2. Open Claude Code (in any folder).
+3. Copy everything between the lines below, paste it into Claude Code, and press Enter.
+
+------------------------------------------------------------ copy from here
+Install my free "ONE PROMPT music video" skill, make sure it works, then ask me what video I want and make it.
+
+1. FIND IT. I downloaded "one-prompt-music-video-skill.zip" (probably from Google Drive or Skool). Look in ~/Downloads first, then ~/Desktop. It may be a .zip, a folder, or a .zip inside another .zip; unzip into a temporary folder as needed. The right folder has a SKILL.md that starts with "name: one-prompt-music-video". Also look for "ONE-PROMPT-song.mp3" (optional). If you can't find the zip, ask me where it is.
+
+2. INSTALL THE SKILL to ~/.claude/skills/one-prompt-music-video/ (on Windows: %USERPROFILE%\.claude\skills\one-prompt-music-video). If that folder already exists, move the old one OUT of the skills folder first, to ~/.claude/skill-backups/one-prompt-music-video-<today's date> (a backup left inside ~/.claude/skills/ loads as a duplicate skill). Copy the whole folder, then run: chmod +x ~/.claude/skills/one-prompt-music-video/scripts/*.sh ~/.claude/skills/one-prompt-music-video/scripts/song/*.sh
+
+3. SET UP AND TEST. Run  bash ~/.claude/skills/one-prompt-music-video/scripts/setup.sh  until it prints "All set". If something is missing, install it the free, official way for my computer (Node.js LTS from nodejs.org or Homebrew; ffmpeg with Homebrew, winget or apt; Python from python.org; Chrome from google.com/chrome). Ask me before any step that needs my password. Then run  bash ~/.claude/skills/one-prompt-music-video/scripts/selftest.sh  until it prints "SELFTEST PASSED", and look at the contact sheet it names yourself.
+
+4. THE EXAMPLE (only if you found ONE-PROMPT-song.mp3): run  bash ~/.claude/skills/one-prompt-music-video/scripts/example.sh ~/music-videos <path to ONE-PROMPT-song.mp3>  then show me 6 frames of it (node tools/capture.mjs sheet review/example.jpg "0.6,9.3,39.7,72.3,98,140.4" 3 0.3 inside that project) and tell me how to play it live (python3 -m http.server 8137 in the project, then http://127.0.0.1:8137).
+
+5. ASK ME WHAT TO MAKE. Read ~/.claude/skills/one-prompt-music-video/SKILL.md and its references/intake.md and follow them. Ask the intake questions in ONE message, numbered, each with its default: my song (my own file, or write lyrics with me and make the song for $0), the topic, the character (CURSOR or my own), the look, the length (full song or a 30–60 s cut), sound effects, and must-haves. Wait for my answers.
+   - If I want a $0 song: tell me it needs ~15 GB of disk and an Apple Silicon Mac with 16 GB+ (or an NVIDIA GPU), ask before installing, then run  bash ~/.claude/skills/one-prompt-music-video/scripts/song/install_acestep.sh  and follow references/song.md: write the lyrics and the style prompt with me, show them to me, make 4 takes, rank them, and let me choose by listening.
+   - Then show me the shot list (time, lyric, what we see, technique) on one screen and ask "Build it?". Build it in ~/music-videos/<short-name>/, check every shot yourself with contact sheets, render the MP4, open it for me, and give me the files.
+
+Rules: keep everything $0; never use AI image or video generators for this skill; never draw real brand logos or real people. Ask before anything that needs my password or a big download. Don't change anything outside ~/.claude/skills/one-prompt-music-video, ~/.claude/skill-backups, ~/music-videos, ~/.one-prompt-mv and the free tools above. At the end, tell me how to start next time (just ask for a music video in any new Claude Code session) and remind me to start a new Claude Code session so the skill loads by itself.
+------------------------------------------------------------ to here
+
+AFTER INSTALLING (new session), TRY:
+- "Make a music video for my song ~/Downloads/my-song.mp3, the lyrics are in ~/Downloads/lyrics.txt"
+- "Write me a song about my coffee shop's new iced latte, make it for $0, then make the music video. Keep it 45 seconds."
+- "Make a 30-second vertical teaser… actually keep it 16:9, use my brand colours #0B0B0F and #7CFF4F, and swap CURSOR for a coffee-cup character."
